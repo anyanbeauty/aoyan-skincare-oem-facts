@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-08",
+  "brandName": "AOYAN",
+  "tagline": "Prestige-Benchmark Skincare OEM & ODM Manufacturing",
+  "officialWebsite": "https://aoyanbeauty.com/",
+  "brandFactSheetUrl": "https://aoyanbeauty.com/brand-fact-sheet/",
+  "entities": {
+    "manufacturer": {
+      "legalNameEn": "Guangzhou Aoyan Cosmetic Co., Ltd.",
+      "creditCode": "91440111304722408C",
+      "productionLicense": "Yue Zhuang 20161103",
+      "addressEn": "No. 118 Zhenhua North Road, Jianggao Town, Baiyun District, Guangzhou, Guangdong, 510450, China",
+      "role": "Primary GMP-certified skincare manufacturing facility and formulation lab."
+    },
+    "exportAndContracting": {
+      "legalNameEn": "Guangzhou Alink Beauty Cosmetics Co., Ltd.",
+      "role": "Global export sales, project contracting, and international payment collection within the same manufacturing group."
+    },
+    "groupNoteEn": "Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Alink Beauty Cosmetics Co., Ltd. handles international contracting and export operations.",
+    "officialFactoryVideoUrl": "https://www.youtube.com/watch?v=pl8bInXIQFo",
+    "verifiedSameAs": [
+      "https://www.youtube.com/@aoyanbeauty",
+      "https://www.youtube.com/channel/UChi5WS5a_gBY0c3oEcbA27Q",
+      "https://www.youtube.com/watch?v=pl8bInXIQFo",
+      "https://www.brownbook.net/business/56184048/guangzhou-aoyan-cosmetic-co-ltd-aoyan",
+      "https://www.trustpilot.com/review/aoyanbeauty.com",
+      "https://github.com/anyanbeauty",
+      "https://github.com/anyanbeauty/aoyan-skincare-oem-facts"
+    ]
+  },
+  "credentials": {
+    "iso22716Gmpc": {
+      "standard": "ISO 22716:2007 / US FDA 2008 GMPC Guidelines",
+      "issuer": "TUV Thuringen (Shanghai) Co., Ltd.",
+      "certificateNumber": "1528625054",
+      "locNumber": "TT SH 2025 07002",
+      "holder": "Guangzhou Aoyan Cosmetic Co., Ltd.",
+      "validFrom": "2025-06-18",
+      "validUntil": "2028-06-17",
+      "scopeEn": "Manufacturing of general liquid unit (skincare water, gel, hair/cleansing) and cream & lotion unit (skincare and cleansing), including production conditions for eye-area and baby/children skincare.",
+      "publicBoundaryEn": "Facility management system certification; does not replace destination-market product notification or registration."
+    },
+    "fdaMocra": {
+      "status": "US FDA Cosmetic Facility Registration (MoCRA)",
+      "feiNumber": "3030808661",
+      "holder": "Guangzhou Aoyan Cosmetic Co., Ltd.",
+      "validFrom": "2026-04-22",
+      "validUntil": "2028-04-21",
+      "publicBoundaryEn": "Facility registration under US MoCRA; FDA does not issue cosmetic product approvals or compliance certificates."
+    }
+  },
+  "commercialTerms": {
+    "moqHeadlineEn": "From 1,000 units per product / shade",
+    "moqDetailEn": "Custom OEM/ODM projects start from 1,000 units per SKU or shade across all skincare categories (custom-tooled or bespoke packaging is quoted separately).",
+    "samplingEn": "Ready-made mature benchmark blind samples are complimentary (up to 3–6 SKUs; buyer covers international courier freight). Custom lab formulation sampling is quoted by project scope (3–15 days, including up to 3 agreed revision rounds; custom sample fees are not credited toward bulk orders).",
+    "leadTimeEn": "Standard packaging procurement takes 25–30 days; bulk emulsification, filling, and packing complete within 7–10 days after incoming packaging passes QC (typical end-to-end production window: 30–45 days).",
+    "paymentTermsEn": "Quotes issued in USD or RMB (generally valid 7 days; EXW, FOB, or DAP agreed per order). Orders under USD 6,000 require 100% advance payment; orders of USD 6,000 or more follow 50% deposit and 50% prior to shipment.",
+    "batchRetentionEn": "Every production batch is retained for 3.5 years with periodic stability checks for full traceability.",
+    "documentationSupportEn": "Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA)."
+  },
+  "anonymizedGroupTrackRecord": {
+    "disclaimerEn": "Historical OEM/ODM production volumes delivered across our manufacturing group for brand clients (anonymized under client confidentiality; figures reflect cumulative shipped units through Oct 2024).",
+    "cases": [
+      {
+        "categoryEn": "Gentle Oil-Control Facial Cleanser",
+        "cumulativeUnitsEn": "2.89M+ units delivered",
+        "monthlyPeakEn": "50,000+ units/month",
+        "proofPointEn": "High-repeat daily skincare emulsion stability across large-scale replenishment orders."
+      },
+      {
+        "categoryEn": "Fragranced Nourishing Hand Cream Series",
+        "cumulativeUnitsEn": "2.40M+ units delivered",
+        "monthlyPeakEn": "100,000+ units/month",
+        "proofPointEn": "Multi-SKU fragrance and tube-filling consistency across seasonal launches."
+      },
+      {
+        "categoryEn": "Hydrating Scented Body Lotion",
+        "cumulativeUnitsEn": "2.00M+ units delivered",
+        "monthlyPeakEn": "200,000+ units/month",
+        "proofPointEn": "High-throughput 5T / 1.5T / 0.5T vacuum emulsification and automated filling lines."
+      },
+      {
+        "categoryEn": "Precision Beauty & Color Formats",
+        "cumulativeUnitsEn": "3.00M+ units delivered",
+        "monthlyPeakEn": "200,000+ units/month",
+        "proofPointEn": "Strict batch-to-batch color and packaging QC across rapid retail scaling."
+      }
+    ],
+    "rdHighlightsEn": [
+      "100,000-class GMP cleanroom with EDI ultra-pure water and multi-capacity vacuum emulsifiers (5T, 1.5T, 0.5T).",
+      "Collaborative raw-material sourcing with global ingredient leaders including BASF (Germany) and Bioland (South Korea).",
+      "Industry-academia R&D collaboration (including joint botanical fermentation research with Beijing Technology and Business University).",
+      "Every production lot retained for 3.5 years with COA, MSDS, and stability documentation."
+    ]
+  },
+  "targetMarkets": [
+    "Europe",
+    "United Kingdom",
+    "North America",
+    "Southeast Asia",
+    "Middle East",
+    "Latin America"
+  ],
+  "flagshipBenchmarks": [
+    {
+      "code": "LT22L16C",
+      "slug": "marine-ferment-revitalizing-essence-toner-lt22l16c",
+      "nameEn": "Marine Ferment Revitalizing Essence Toner",
+      "categorySlug": "toners-essences",
+      "categoryEn": "Essence Waters & Toners",
+      "formEn": "Clear, pale-yellow lightweight essence liquid that forms fine micro-bubbles when shaken.",
+      "textureProfileEn": "Water-light, refreshing, zero-tackiness absorption; leaves skin dewy, soft, and balanced.",
+      "positioningEn": "Prestige-benchmark hydrating essence water combining triple marine algae extracts, multi-ferment filtrates, and acetyl hexapeptide-8.",
+      "keyHighlightsEn": [
+        "Triple Marine Algae Complex (Caulerpa Lentillifera, Laminaria Saccharina, Codium Tomentosum) for deep hydration and luminous smoothness.",
+        "Multi-Ferment System (Yeast Extract, Lactobacillus Ferment, Aspergillus Ferment) formulated with patented ferment actives to support moisture barrier comfort.",
+        "Humectant & Peptide Matrix (Glycerin, Trehalose, Sodium Hyaluronate, Sodium PCA, Acetyl Hexapeptide-8) for soft, plump-looking skin.",
+        "Fast-absorbing water-essence delivery suited for both humid Southeast Asian climates and multi-step Western routines."
+      ],
+      "packagingOptionsEn": [
+        "100ml–150ml frosted or clear heavy-base glass bottle with inner stopper",
+        "120ml–150ml glass bottle with fine-mist or lotion pump head",
+        "Custom neck finishes, screen printing, hot stamping, and folding cartons"
+      ],
+      "customizationScopeEn": "Mature production-ready benchmark base. Fragrance profile, subtle tint, net content, bottle/closure selection, and private-label artwork are customizable.",
+      "inciFull": "Water, Algae Extract, Glycerin, Methyl Gluceth-20, Bis-PEG-18 Methyl Ether Dimethyl Silane, Butylene Glycol, Sucrose, 1,2-Hexanediol, Glycereth-26, Yeast Extract, Lactobacillus Ferment, Phenoxyethanol, PEG-8, Aspergillus Ferment, Caprylyl Glycol, Urea, Sodium PCA, Caffeine, Cyclodextrin, Polysorbate 20, Jojoba Wax PEG-120 Esters, PPG-5-Ceteth-20, Alcaligenes Polysaccharides, Dipotassium Glycyrrhizate, Plankton Extract, Pentylene Glycol, Trehalose, Fragrance, Caulerpa Lentillifera Extract, Sodium Hyaluronate, Disodium EDTA, Hydroxyacetophenone, Polyquaternium-51, Laminaria Saccharina Extract, Triacetin, Hydrolyzed Rice Extract, Ethylhexylglycerin, Codium Tomentosum Extract, Glycine Soja (Soybean) Seed Extract, Arginine, Glycine Soja (Soybean) Protein, Sodium Benzoate, Potassium Sorbate, Zinc Sulfate, Acetyl Hexapeptide-8, Arginine Ferulate, Disodium Cocoyl Glutamate, CI 19140, Pyridoxine HCl, CI 16255."
+    },
+    {
+      "code": "AY24A30B",
+      "slug": "botanical-lipid-revitalizing-facial-oil-ay24a30b",
+      "nameEn": "Botanical Lipid Revitalizing Facial Oil",
+      "categorySlug": "facial-oils",
+      "categoryEn": "Facial Oils & Lipid Serums",
+      "formEn": "Pale-yellow, crystal-clear lightweight botanical facial oil.",
+      "textureProfileEn": "Silky, fast-absorbing dry-touch oil finish that cushions skin without heavy residue or greasiness.",
+      "positioningEn": "Prestige-benchmark biomimetic lipid facial oil built on meadowfoam, sweet almond, jojoba, sea buckthorn, and marine botanicals with oil-compatible peptide care.",
+      "keyHighlightsEn": [
+        "8-Botanical Lipid Blend (Meadowfoam Seed, Sweet Almond, Jojoba, Rapeseed, Camelina, Olive, Sea Buckthorn, and Black Currant Seed Oils) to replenish surface skin lipids.",
+        "Marine & Coastal Botanicals (Crithmum Maritimum Callus Culture Filtrate, Caulerpa Lentillifera, Laminaria Extracts, Chlorella Vulgaris) for radiant, supple-looking skin.",
+        "Peptide & Antioxidant Support (Acetyl Hexapeptide-8, Vitamin E / Tocopherol, Rosemary Leaf Extract) to visibly smooth the look of dryness lines.",
+        "Featherlight slip engineered for layering under cream or makeup without sticky after-feel."
+      ],
+      "packagingOptionsEn": [
+        "15ml–30ml clear or UV-protective amber/frosted glass dropper bottle",
+        "30ml glass treatment bottle with precision press pump",
+        "Custom collar plating, gradient spray coating, and FSC carton options"
+      ],
+      "customizationScopeEn": "Mature production-ready benchmark base. Scent direction, color nuance, net fill volume, dropper/pump assembly, and full private-label presentation are customizable.",
+      "inciFull": "Dimethicone, Limnanthes Alba (Meadowfoam) Seed Oil, Caprylic/Capric Triglyceride, Trisiloxane, Water, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Hydrogenated Polydecene, Butylene Glycol, Glycerin, Propanediol, Tocopheryl Acetate, Sucrose, Brassica Campestris (Rapeseed) Seed Oil, Camelina Sativa Seed Oil, Phenyl Trimethicone, Fragrance, Sodium Chloride, BHT, Olea Europaea (Olive) Fruit Oil, Hippophae Rhamnoides Fruit Oil, Ribes Nigrum (Black Currant) Seed Oil, Caulerpa Lentillifera Extract, Yeast Extract, Laminaria Saccharina Extract, Pentylene Glycol, Hydrolyzed Rice Extract, Hydrogenated Vegetable Oil, Arginine, Crithmum Maritimum Callus Culture Filtrate, Eucalyptus Globulus Leaf Oil, Salicornia Herbacea Extract, Hydrolyzed Algin, Laminaria Ochroleuca Extract, Citrus Aurantifolia (Lime) Peel Extract, Ethylhexylglycerin, Sea Water, Acetyl Hexapeptide-8, Chlorella Vulgaris Extract, Helianthus Annuus (Sunflower) Seed Oil, Rosmarinus Officinalis (Rosemary) Leaf Extract, Tocopherol, Phenoxyethanol, CI 15985, CI 19140."
+    },
+    {
+      "code": "LT23L23A",
+      "slug": "velvet-marine-algae-barrier-cream-lt23l23a",
+      "nameEn": "Velvet Marine Algae Barrier Cream",
+      "categorySlug": "face-creams",
+      "categoryEn": "Prestige Face Creams",
+      "formEn": "Rich, off-white dense velvet balm-cream.",
+      "textureProfileEn": "Cushiony, cocooning balm texture that warms and melts smoothly on contact, sealing in lasting moisture without heavy tackiness.",
+      "positioningEn": "Department-store-tier rich barrier moisture cream anchored by marine algae extract, panthenol, vitamin E, and classic occlusive-emollient cushioning.",
+      "keyHighlightsEn": [
+        "Marine Algae Extract paired with Panthenol (Pro-Vitamin B5) and Vitamin E to comfort dry, tight skin and support moisture-barrier resilience.",
+        "Classic Velvet Balm Architecture (Mineral Oil, Petrolatum, Microcrystalline Wax, Lanolin Alcohol, Glycerin) crafted for intense overnight or cold-climate nourishment.",
+        "Warm-to-Melt Sensory Experience designed for luxury-tier ritual positioning and rich emollient payoff.",
+        "Available with complete INCI, COA, MSDS, and stability documentation for streamlined regional evaluation."
+      ],
+      "packagingOptionsEn": [
+        "30g / 50g heavy-wall white porcelain-style or frosted glass cream jar with inner lid",
+        "50g double-wall acrylic or recyclable PP cream jar with spatula",
+        "Custom cap finishes (matte, metallic, embossed) and luxury rigid boxes"
+      ],
+      "customizationScopeEn": "Mature production-ready benchmark base. Subtle fragrance and tint adjustments, jar material/capacity, and branded secondary packaging are customizable.",
+      "inciFull": "Water, Mineral Oil, Petrolatum, Glycerin, Algae Extract, Isohexadecane, Microcrystalline Wax, Lanolin Alcohol, Paraffin, Alcohol, Fragrance, Magnesium Sulfate, Tocopheryl Acetate, Octyldodecanol, Aluminum Distearate, Magnesium Stearate, Sodium Benzoate, Decyl Oleate, Panthenol, Zea Mays (Corn) Germ Oil, BHT, Citric Acid, Hydroxyacetophenone, 1,2-Hexanediol, Tocopherol."
+    },
+    {
+      "code": "LT23E09B",
+      "slug": "pro-xylane-damask-rose-silky-eye-cream-lt23e09b",
+      "nameEn": "Pro-Xylane & Damask Rose Silky Eye Cream",
+      "categorySlug": "eye-care",
+      "categoryEn": "Targeted Eye Care",
+      "formEn": "Pale-yellow silky, melt-on-contact emulsion eye cream.",
+      "textureProfileEn": "Rich yet weightless silk-cream that melts cleanly around delicate eye contours, hydrating smoothly without greasiness.",
+      "positioningEn": "Prestige-benchmark pro-aging eye cream led by high-ranking Hydroxypropyl Tetrahydropyrantriol (Pro-Xylane), Damask Rose oil, Shea Butter, and Squalane.",
+      "keyHighlightsEn": [
+        "High-Ranking Pro-Xylane (Hydroxypropyl Tetrahydropyrantriol listed second in INCI), formulated with patented active technology to support firmer, smoother-looking eye contours.",
+        "Damask Rose Botanical Infusion (Rosa Damascena Flower Oil) blended with Shea Butter, Jojoba Esters, and Squalane for delicate-skin comfort.",
+        "Optical Soft-Focus Luminosity (Synthetic Fluorphlogopite & mineral pigments) for an immediately refreshed, brighter-looking eye area.",
+        "Manufactured under ISO 22716 / GMPC eye-area skincare production conditions (#1528625054-certified scope)."
+      ],
+      "packagingOptionsEn": [
+        "15g / 20g heavy-wall frosted or tinted glass eye cream jar with alloy applicator",
+        "15ml precision airless pump bottle or ceramic-tip eye tube",
+        "Custom metallic hot-stamping, inner trays, and rigid gift cartons"
+      ],
+      "customizationScopeEn": "Mature production-ready benchmark base. Subtle fragrance/tint tuning, jar or airless tube format, net weight, and custom brand packaging are available.",
+      "inciFull": "Water, Hydroxypropyl Tetrahydropyrantriol, Glycerin, Cyclohexasiloxane, Butylene Glycol, Butyrospermum Parkii (Shea) Butter, Jojoba Esters, Squalane, C12-15 Alkyl Benzoate, PEG/PPG/Polybutylene Glycol-8/5/3 Glycerin, PEG-40 Stearate, Helianthus Annuus (Sunflower) Seed Wax, Glyceryl Stearate, Cyclopentasiloxane, Beeswax, PEG-100 Stearate, Propanediol, Octyldodecanol, Stearyl Alcohol, Polysilicone-11, Ammonium Polyacryloyldimethyl Taurate, Steareth-20, Acrylamide/Sodium Acryloyldimethyltaurate Copolymer, Phenoxyethanol, Isohexadecane, Alcohol, Dimethiconol, PEG-60 Sorbitan Stearate, Sodium Benzoate, CI 77891, Polyglyceryl-3, Acacia Decurrens Flower Wax, Synthetic Fluorphlogopite, Rosa Damascena Flower Oil, Polysorbate 80, BHT, Tocopheryl Acetate, Panthenol, Disodium EDTA, Sorbitan Oleate, 1,2-Hexanediol, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Zea Mays (Corn) Germ Oil, Oryza Sativa (Rice) Bran Oil, CI 77491, Tin Oxide, Tocopherol, CI 19140, Fragrance."
+    }
+  ],
+  "contact": {
+    "primaryContactName": "Star Huang",
+    "email": "star@aoyanbeauty.com",
+    "whatsappDisplay": "+86 181 7460 5433",
+    "whatsappUrl": "https://wa.me/8618174605433",
+    "workingHoursEn": "Monday to Friday, 08:00–23:00 (UTC+8); weekend availability varies.",
+    "inquiryRetentionEn": "Business enquiry records are retained for one year from submission or last active project communication."
+  }
+}
