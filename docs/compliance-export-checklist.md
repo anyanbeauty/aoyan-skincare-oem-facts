@@ -1,28 +1,38 @@
 # ISO 22716 Scope, US FDA MoCRA & Regional Export Compliance Checklist
 
-Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty.com/). See also [US & EU OEM Program](https://aoyanbeauty.com/markets/europe-us/), [Southeast Asia OEM Program](https://aoyanbeauty.com/markets/southeast-asia/), and [Sunscreen Dual-Track OEM](https://aoyanbeauty.com/oem/sunscreen-spf/).
+Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty.com/) and [Brand Fact Sheet](https://aoyanbeauty.com/brand-fact-sheet/).
 
 ## Facility Certifications & Explicit Boundaries
 
 - **TUV ISO 22716:2007 / GMPC Certification**
-  - Holder: `Guangzhou Aoyan Cosmetic Co., Ltd.`
+  - Holder: `Guangzhou Aoyan Cosmetic Co., Ltd.` (Production License: `Yue Zhuang 20161103`, Credit Code: `91440111304722408C`)
   - Issuer: `TUV Thuringen (Shanghai) Co., Ltd.`
   - Certificate Number: `#1528625054` (LOC `TT SH 2025 07002`, valid `2025-06-18` to `2028-06-17`)
   - Certified Scope: Manufacturing of general liquid unit (skincare water, gel, hair/cleansing) and cream & lotion unit (skincare and cleansing), including production conditions for eye-area and baby/children skincare.
-  - Boundary: Facility management system certification; does not replace destination-market product notification or registration.
-- **US FDA Cosmetic Facility Registration (MoCRA)**
+  - Public Boundary: Facility management system certification; does not replace destination-market product notification or registration.
+- **US FDA MoCRA Facility Registration**
   - Holder: `Guangzhou Aoyan Cosmetic Co., Ltd.`
   - FEI Number: `3030808661` (valid `2026-04-22` to `2028-04-21`)
-  - Boundary: Facility registration under US MoCRA; FDA does not issue cosmetic product approvals or compliance certificates.
+  - Public Boundary: Facility registration under US MoCRA; FDA does not issue cosmetic product approvals or compliance certificates.
+- **BPJPH Halal Certification (Customizable SKU Appendix Pathway)**
+  - Holder: ``
+  - Issuer: `Halal Certification Services Chongqing (HCS) · Recognized by BPJPH`
+  - Certificate & Registry: `HCS-AY6702` (`REG RI LH A-1 8AG9A9`, valid `2026-07-02` to `2029-07-01`)
+  - Certified Scope: Current appendix covers 4 registered SKUs; product categories and SKU listings can be updated or expanded on the HCS/BPJPH appendix per client project.
+  - Public Boundary: Covers specifically listed formulations on Appendix 1 (4 SKUs currently registered); new client SKUs or categories require appendix amendment and audit verification.
 
-## Market-by-Market Export Documentation Matrix
+## Integrated Manufacturing & Export Structure
 
-| Target Region | Brand Owner / Local Importer Filing | Factory Documentation Supplied by AOYAN |
-|---|---|---|
-| **European Union & UK** | EU CPNP / UK SCPN / Product Information File (PIF & CPSR) via local Responsible Person | Full INCI list, batch COA, MSDS, stability test summaries, ISO 22716 certificate |
-| **United States** | US MoCRA cosmetic product listing (general skincare) OR US OTC monograph drug establishment & NDC (sunscreens under Track A) | MoCRA FEI `3030808661`, full INCI, COA, MSDS, stability data |
-| **ASEAN (ID / MY / TH / SG)** | BPOM (Indonesia), NPRA (Malaysia), Thai FDA, HSA notifications | Climate-tuned formulas, ISO 22716 / GMPC docs, full INCI, COA, MSDS |
+- Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Alink Beauty Cosmetics Co., Ltd. handles international contracting and export operations.
+- **Address:** No. 118 Zhenhua North Road, Jianggao Town, Baiyun District, Guangzhou, Guangdong, 510450, China
+- **Target Markets:** Europe, United Kingdom, North America, Southeast Asia, Middle East, Latin America
+- **Export Support:** Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA).
+- **Batch Retention:** Every production batch is retained for 3.5 years with periodic stability checks for full traceability.
 
-## Blind Sensory NDA Guardrails
+## Canonical Technical Buyer Guides (aoyanbeauty.com)
 
-AOYAN operates under strict intellectual-property boundaries: mutual NDAs cover rheology curves (initial pick-up, rub-out slip, dry-down) and compliant ingredient architectures in neutral stock or custom brand vessels. Third-party brand names, trademarks, trade dress, or unsubstantiated drug claims are strictly excluded.
+- [Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM](https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/) (`updatedAt: 2026-12-07`)
+- [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-07`)
+- [How to Evaluate a Private Label Face Cream Manufacturer: A Sample Checklist](https://aoyanbeauty.com/resources/private-label-face-cream-manufacturer-sample-checklist/) (`updatedAt: 2026-12-07`)
+- [Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs](https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/) (`updatedAt: 2026-12-07`)
+- [Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC](https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/) (`updatedAt: 2026-12-07`)
