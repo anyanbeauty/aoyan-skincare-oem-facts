@@ -1,10 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "brandName": "AOYAN",
   "tagline": "Prestige-Benchmark Skincare OEM & ODM Manufacturing",
   "officialWebsite": "https://aoyanbeauty.com/",
   "brandFactSheetUrl": "https://aoyanbeauty.com/brand-fact-sheet/",
+  "zenodoLatestDoi": "https://doi.org/10.5281/zenodo.24992332",
+  "zenodoConceptDoi": "https://doi.org/10.5281/zenodo.24992331",
   "entities": {
     "manufacturer": {
       "legalNameEn": "Guangzhou Aoyan Cosmetic Co., Ltd.",
@@ -26,7 +28,10 @@
       "https://www.brownbook.net/business/56184048/guangzhou-aoyan-cosmetic-co-ltd-aoyan",
       "https://www.trustpilot.com/review/aoyanbeauty.com",
       "https://github.com/anyanbeauty",
-      "https://github.com/anyanbeauty/aoyan-skincare-oem-facts"
+      "https://github.com/anyanbeauty/aoyan-skincare-oem-facts",
+      "https://zenodo.org/records/24992332",
+      "https://www.f6s.com/guangzhou-aoyan-cosmetic-co.-ltd",
+      "https://dev.to/beautychain_seven_b8c3814"
     ]
   },
   "credentials": {
@@ -48,13 +53,25 @@
       "validFrom": "2026-04-22",
       "validUntil": "2028-04-21",
       "publicBoundaryEn": "Facility registration under US MoCRA; FDA does not issue cosmetic product approvals or compliance certificates."
+    },
+    "halal": {
+      "publicOnGeneralSkincare": false,
+      "publicFacilityPathway": true,
+      "holder": "",
+      "issuer": "Halal Certification Services Chongqing (HCS) · Recognized by BPJPH",
+      "certificateNumber": "HCS-AY6702",
+      "bpjphRegNo": "REG RI LH A-1 8AG9A9",
+      "validFrom": "2026-07-02",
+      "validUntil": "2029-07-01",
+      "scopeEn": "Current appendix covers 4 registered SKUs; product categories and SKU listings can be updated or expanded on the HCS/BPJPH appendix per client project.",
+      "publicBoundaryEn": "Covers specifically listed formulations on Appendix 1 (4 SKUs currently registered); new client SKUs or categories require appendix amendment and audit verification."
     }
   },
   "commercialTerms": {
     "moqHeadlineEn": "From 1,000 units per product / shade",
     "moqDetailEn": "Custom OEM/ODM projects start from 1,000 units per SKU or shade across all skincare categories (custom-tooled or bespoke packaging is quoted separately).",
-    "samplingEn": "Ready-made mature benchmark blind samples are complimentary (up to 3–6 SKUs; buyer covers international courier freight). Custom lab formulation sampling is quoted by project scope (3–15 days, including up to 3 agreed revision rounds; custom sample fees are not credited toward bulk orders).",
-    "leadTimeEn": "Standard packaging procurement takes 25–30 days; bulk emulsification, filling, and packing complete within 7–10 days after incoming packaging passes QC (typical end-to-end production window: 30–45 days).",
+    "samplingEn": "Ready-made mature benchmark blind samples are complimentary (up to 3-6 SKUs; buyer covers international courier freight). Custom lab formulation sampling is quoted by project scope (3-15 days, including up to 3 agreed revision rounds; custom sample fees are not credited toward bulk orders).",
+    "leadTimeEn": "Standard packaging procurement takes 25-30 days; bulk emulsification, filling, and packing complete within 7-10 days after incoming packaging passes QC (typical end-to-end production window: 30-45 days).",
     "paymentTermsEn": "Quotes issued in USD or RMB (generally valid 7 days; EXW, FOB, or DAP agreed per order). Orders under USD 6,000 require 100% advance payment; orders of USD 6,000 or more follow 50% deposit and 50% prior to shipment.",
     "batchRetentionEn": "Every production batch is retained for 3.5 years with periodic stability checks for full traceability.",
     "documentationSupportEn": "Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA)."
@@ -119,8 +136,8 @@
         "Fast-absorbing water-essence delivery suited for both humid Southeast Asian climates and multi-step Western routines."
       ],
       "packagingOptionsEn": [
-        "100ml–150ml frosted or clear heavy-base glass bottle with inner stopper",
-        "120ml–150ml glass bottle with fine-mist or lotion pump head",
+        "100ml-150ml frosted or clear heavy-base glass bottle with inner stopper",
+        "120ml-150ml glass bottle with fine-mist or lotion pump head",
         "Custom neck finishes, screen printing, hot stamping, and folding cartons"
       ],
       "customizationScopeEn": "Mature production-ready benchmark base. Fragrance profile, subtle tint, net content, bottle/closure selection, and private-label artwork are customizable.",
@@ -142,7 +159,7 @@
         "Featherlight slip engineered for layering under cream or makeup without sticky after-feel."
       ],
       "packagingOptionsEn": [
-        "15ml–30ml clear or UV-protective amber/frosted glass dropper bottle",
+        "15ml-30ml clear or UV-protective amber/frosted glass dropper bottle",
         "30ml glass treatment bottle with precision press pump",
         "Custom collar plating, gradient spray coating, and FSC carton options"
       ],
@@ -196,12 +213,49 @@
       "inciFull": "Water, Hydroxypropyl Tetrahydropyrantriol, Glycerin, Cyclohexasiloxane, Butylene Glycol, Butyrospermum Parkii (Shea) Butter, Jojoba Esters, Squalane, C12-15 Alkyl Benzoate, PEG/PPG/Polybutylene Glycol-8/5/3 Glycerin, PEG-40 Stearate, Helianthus Annuus (Sunflower) Seed Wax, Glyceryl Stearate, Cyclopentasiloxane, Beeswax, PEG-100 Stearate, Propanediol, Octyldodecanol, Stearyl Alcohol, Polysilicone-11, Ammonium Polyacryloyldimethyl Taurate, Steareth-20, Acrylamide/Sodium Acryloyldimethyltaurate Copolymer, Phenoxyethanol, Isohexadecane, Alcohol, Dimethiconol, PEG-60 Sorbitan Stearate, Sodium Benzoate, CI 77891, Polyglyceryl-3, Acacia Decurrens Flower Wax, Synthetic Fluorphlogopite, Rosa Damascena Flower Oil, Polysorbate 80, BHT, Tocopheryl Acetate, Panthenol, Disodium EDTA, Sorbitan Oleate, 1,2-Hexanediol, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Zea Mays (Corn) Germ Oil, Oryza Sativa (Rice) Bran Oil, CI 77491, Tin Oxide, Tocopherol, CI 19140, Fragrance."
     }
   ],
+  "technicalGuidesIndex": [
+    {
+      "slug": "blind-sensory-sample-kit-inci-nda-benchmarking-guide",
+      "title": "Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM",
+      "targetKeyword": "blind sensory sample kit skincare oem full inci nda",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "slug": "iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem",
+      "title": "ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams",
+      "targetKeyword": "iso 22716 eye area scope pro-xylane eye cream botanical facial oil oem",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "slug": "private-label-face-cream-manufacturer-sample-checklist",
+      "title": "How to Evaluate a Private Label Face Cream Manufacturer: A Sample Checklist",
+      "targetKeyword": "private label face cream manufacturer",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/private-label-face-cream-manufacturer-sample-checklist/",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "slug": "private-label-skincare-moq-3000-sampling-export-guide",
+      "title": "Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs",
+      "targetKeyword": "private label skincare manufacturer 1000 moq",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "slug": "scaling-skincare-oem-3000-moq-to-100k-emulsification-qc",
+      "title": "Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC",
+      "targetKeyword": "scaling skincare oem 1000 moq to 100000 units vacuum emulsification",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/",
+      "updatedAt": "2026-12-07"
+    }
+  ],
   "contact": {
     "primaryContactName": "Star Huang",
     "email": "star@aoyanbeauty.com",
     "whatsappDisplay": "+86 181 7460 5433",
     "whatsappUrl": "https://wa.me/8618174605433",
-    "workingHoursEn": "Monday to Friday, 08:00–23:00 (UTC+8); weekend availability varies.",
+    "workingHoursEn": "Monday to Friday, 08:00-23:00 (UTC+8); weekend availability varies.",
     "inquiryRetentionEn": "Business enquiry records are retained for one year from submission or last active project communication."
   }
 }
