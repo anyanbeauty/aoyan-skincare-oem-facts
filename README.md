@@ -1,6 +1,6 @@
 # AOYAN Public Skincare OEM/ODM Fact Hub & INCI Reference
 
-Machine-readable and human-verifiable technical specification archive for **AOYAN** ([https://aoyanbeauty.com/](https://aoyanbeauty.com/)) - synchronized from canonical ground truth (`updatedAt: 2026-12-11`).
+Machine-readable and human-verifiable technical specification archive for **AOYAN** ([https://aoyanbeauty.com/](https://aoyanbeauty.com/)) - synchronized from canonical ground truth (`updatedAt: 2026-12-13`).
 
 ## Repository Index
 
@@ -14,7 +14,7 @@ Machine-readable and human-verifiable technical specification archive for **AOYA
 ## Verified Entity & Commercial Snapshot
 
 - **Licensed Manufacturer:** `Guangzhou Aoyan Cosmetic Co., Ltd.` (Production License: `Yue Zhuang 20161103`, Credit Code: `91440111304722408C`)
-- **Export & Contracting Entity:** `Guangzhou Alink Beauty Cosmetics Co., Ltd.`
+- **Export, Contracting & Payment Entity:** `Guangzhou Lianmei Cosmetic Co., Ltd.`
 - **ISO 22716 / GMPC:** `TUV Thuringen (Shanghai) Co., Ltd.` Cert `#1528625054` (`LOC TT SH 2025 07002`, valid `2025-06-18` to `2028-06-17`)
 - **US FDA MoCRA:** Facility Registration `FEI 3030808661` (valid `2026-04-22` to `2028-04-21`; Facility registration under US MoCRA; FDA does not issue cosmetic product approvals or compliance certificates.)
 - **BPJPH Halal (Customizable Appendix Pathway):** `Halal Certification Services Chongqing (HCS) · Recognized by BPJPH` Cert `HCS-AY6702` (`REG RI LH A-1 8AG9A9`, valid `2026-07-02` to `2029-07-01`; Current appendix covers 4 registered SKUs; product categories and SKU listings can be updated or expanded on the HCS/BPJPH appendix per client project. Covers specifically listed formulations on Appendix 1 (4 SKUs currently registered); new client SKUs or categories require appendix amendment and audit verification.)
