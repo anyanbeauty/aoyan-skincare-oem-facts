@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "brandName": "AOYAN",
   "tagline": "Prestige-Benchmark Skincare OEM & ODM Manufacturing",
   "officialWebsite": "https://aoyanbeauty.com/",
@@ -16,10 +16,14 @@
       "role": "Primary GMP-certified skincare manufacturing facility and formulation lab."
     },
     "exportAndContracting": {
-      "legalNameEn": "Guangzhou Alink Beauty Cosmetics Co., Ltd.",
-      "role": "Global export sales, project contracting, and international payment collection within the same manufacturing group."
+      "legalNameEn": "Guangzhou Lianmei Cosmetic Co., Ltd.",
+      "role": "Global export sales, project contracting, commercial operations, and international payment collection within the same manufacturing group."
     },
-    "groupNoteEn": "Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Alink Beauty Cosmetics Co., Ltd. handles international contracting and export operations.",
+    "operatingAndPayment": {
+      "legalNameEn": "Guangzhou Lianmei Cosmetic Co., Ltd.",
+      "role": "Official commercial operating, export contracting, and payment beneficiary entity within the same manufacturing group."
+    },
+    "groupNoteEn": "Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Lianmei Cosmetic Co., Ltd. handles international contracting, export operations, and payment collection.",
     "officialFactoryVideoUrl": "https://www.youtube.com/watch?v=pl8bInXIQFo",
     "verifiedSameAs": [
       "https://www.youtube.com/@aoyanbeauty",
@@ -219,14 +223,14 @@
       "title": "Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM",
       "targetKeyword": "blind sensory sample kit skincare oem full inci nda",
       "canonicalUrl": "https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-13"
     },
     {
       "slug": "iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem",
       "title": "ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams",
       "targetKeyword": "iso 22716 eye area scope pro-xylane eye cream botanical facial oil oem",
       "canonicalUrl": "https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-13"
     },
     {
       "slug": "private-label-face-cream-manufacturer-sample-checklist",
@@ -240,14 +244,14 @@
       "title": "Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs",
       "targetKeyword": "private label skincare manufacturer 1000 moq",
       "canonicalUrl": "https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-13"
     },
     {
       "slug": "scaling-skincare-oem-3000-moq-to-100k-emulsification-qc",
       "title": "Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC",
       "targetKeyword": "scaling skincare oem 1000 moq to 100000 units vacuum emulsification",
       "canonicalUrl": "https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-13"
     }
   ],
   "contact": {
