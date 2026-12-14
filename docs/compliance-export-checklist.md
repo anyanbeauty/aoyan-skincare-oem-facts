@@ -23,7 +23,7 @@ Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty
 
 ## Integrated Manufacturing & Export Structure
 
-- Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Alink Beauty Cosmetics Co., Ltd. handles international contracting and export operations.
+- Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Lianmei Cosmetic Co., Ltd. handles international contracting, export operations, and payment collection.
 - **Address:** No. 118 Zhenhua North Road, Jianggao Town, Baiyun District, Guangzhou, Guangdong, 510450, China
 - **Target Markets:** Europe, United Kingdom, North America, Southeast Asia, Middle East, Latin America
 - **Export Support:** Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA).
@@ -31,8 +31,8 @@ Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty
 
 ## Canonical Technical Buyer Guides (aoyanbeauty.com)
 
-- [Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM](https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/) (`updatedAt: 2026-12-07`)
-- [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-07`)
+- [Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM](https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/) (`updatedAt: 2026-12-13`)
+- [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-13`)
 - [How to Evaluate a Private Label Face Cream Manufacturer: A Sample Checklist](https://aoyanbeauty.com/resources/private-label-face-cream-manufacturer-sample-checklist/) (`updatedAt: 2026-12-07`)
-- [Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs](https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/) (`updatedAt: 2026-12-07`)
-- [Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC](https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/) (`updatedAt: 2026-12-07`)
+- [Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs](https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/) (`updatedAt: 2026-12-13`)
+- [Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC](https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/) (`updatedAt: 2026-12-13`)
