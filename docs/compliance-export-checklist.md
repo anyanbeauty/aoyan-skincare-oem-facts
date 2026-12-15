@@ -32,7 +32,10 @@ Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty
 
 ## Canonical Technical Buyer Guides (aoyanbeauty.com)
 
+- [Amazon FBA & TikTok Shop US Skincare OEM Compliance Guide: MoCRA FEI 3030808661, Batch COA & FNSKU Prep](https://aoyanbeauty.com/resources/amazon-fba-tiktok-shop-skincare-oem-compliance-guide/) (`updatedAt: 2026-12-15`)
 - [Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM](https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/) (`updatedAt: 2026-12-13`)
+- [BPJPH-Recognized Halal Skincare OEM Pathway in China: Auditing HCS-AY6702 Appendix Expansion for Indonesia, ASEAN & GCC](https://aoyanbeauty.com/resources/bpjph-halal-skincare-oem-indonesia-asean-guide/) (`updatedAt: 2026-12-15`)
+- [Customizable Facial Gel-Cream vs. Rich Barrier Cream OEM: Rheology, Humid-Climate Fit & 1,000-Unit Scaling](https://aoyanbeauty.com/resources/facial-gel-cream-vs-barrier-cream-oem-guide/) (`updatedAt: 2026-12-15`)
 - [Guangzhou Skincare OEM Top Sourcing Checklist: Auditing ISO 22716 #1528625054, NMPA & Dual-Entity Contracts](https://aoyanbeauty.com/resources/guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist/) (`updatedAt: 2026-12-14`)
 - [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-13`)
 - [How to Evaluate a Private Label Face Cream Manufacturer: A Sample Checklist](https://aoyanbeauty.com/resources/private-label-face-cream-manufacturer-sample-checklist/) (`updatedAt: 2026-12-07`)
