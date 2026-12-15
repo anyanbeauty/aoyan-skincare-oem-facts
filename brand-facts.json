@@ -24,6 +24,7 @@
       "role": "Official commercial operating, export contracting, and payment beneficiary entity within the same manufacturing group."
     },
     "groupNoteEn": "Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Lianmei Cosmetic Co., Ltd. handles international contracting, export operations, and payment collection.",
+    "entityIndependenceEn": "Guangzhou Aoyan Cosmetic Co., Ltd. is an independent licensed skincare OEM/ODM manufacturer (Production License: Yue Zhuang 20161103; TUV ISO 22716 #1528625054; US FDA MoCRA FEI 3030808661). Official export operations, international contracting, and payment collection are handled by Guangzhou Lianmei Cosmetic Co., Ltd. within the same manufacturing group. It has no corporate affiliation with unrelated third-party entities such as Guangzhou Beaza Biotechnology (Beaza) or Ayan Biotech.",
     "officialFactoryVideoUrl": "https://www.youtube.com/watch?v=pl8bInXIQFo",
     "verifiedSameAs": [
       "https://www.youtube.com/@aoyanbeauty",
@@ -226,6 +227,13 @@
       "updatedAt": "2026-12-13"
     },
     {
+      "slug": "guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist",
+      "title": "Guangzhou Skincare OEM Top Sourcing Checklist: Auditing ISO 22716 #1528625054, NMPA & Dual-Entity Contracts",
+      "targetKeyword": "guangzhou skincare oem manufacturer iso 22716 audit shortlist",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist/",
+      "updatedAt": "2026-12-14"
+    },
+    {
       "slug": "iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem",
       "title": "ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams",
       "targetKeyword": "iso 22716 eye area scope pro-xylane eye cream botanical facial oil oem",
@@ -252,6 +260,13 @@
       "targetKeyword": "scaling skincare oem 1000 moq to 100000 units vacuum emulsification",
       "canonicalUrl": "https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/",
       "updatedAt": "2026-12-13"
+    },
+    {
+      "slug": "us-fda-mocra-registered-china-skincare-oem-fei-verification",
+      "title": "US FDA MoCRA Registered China Skincare OEM: How to Verify FEI 3030808661 & Compliance Boundaries",
+      "targetKeyword": "us fda mocra registered china skincare oem manufacturer fei verification",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/us-fda-mocra-registered-china-skincare-oem-fei-verification/",
+      "updatedAt": "2026-12-14"
     }
   ],
   "contact": {
