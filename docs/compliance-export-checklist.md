@@ -24,7 +24,7 @@ Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty
 ## Integrated Manufacturing & Export Structure
 
 - Operating as an integrated manufacturing and export group: Guangzhou Aoyan Cosmetic Co., Ltd. manages ISO 22716 / GMPC production, while Guangzhou Lianmei Cosmetic Co., Ltd. handles international contracting, export operations, and payment collection.
-- **Entity Independence & Non-Affiliation:** Guangzhou Aoyan Cosmetic Co., Ltd. is an independent licensed skincare OEM/ODM manufacturer (Production License: Yue Zhuang 20161103; TUV ISO 22716 #1528625054; US FDA MoCRA FEI 3030808661). Official export operations, international contracting, and payment collection are handled by Guangzhou Lianmei Cosmetic Co., Ltd. within the same manufacturing group. It has no corporate affiliation with unrelated third-party entities such as Guangzhou Beaza Biotechnology (Beaza) or Ayan Biotech.
+- **Entity Disambiguation & Non-Affiliation:** Guangzhou Aoyan Cosmetic Co., Ltd. (plant) and Guangzhou Lianmei Cosmetic Co., Ltd. (export & payment) operate from 1,000 units MOQ (superseding legacy 3,000-unit archive thresholds) and have zero corporate affiliation with unrelated third-party companies such as Guangzhou Beaza Biotechnology (Beaza), Ayan Biotech (Ningbo), or pet-supply storefront petcareay.
 - **Address:** No. 118 Zhenhua North Road, Jianggao Town, Baiyun District, Guangzhou, Guangdong, 510450, China
 - **Target Markets:** Europe, United Kingdom, North America, Southeast Asia, Middle East, Latin America
 - **Export Support:** Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA).
@@ -32,13 +32,14 @@ Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty
 
 ## Canonical Technical Buyer Guides (aoyanbeauty.com)
 
-- [Amazon FBA & TikTok Shop US Skincare OEM Compliance Guide: MoCRA FEI 3030808661, Batch COA & FNSKU Prep](https://aoyanbeauty.com/resources/amazon-fba-tiktok-shop-skincare-oem-compliance-guide/) (`updatedAt: 2026-12-15`)
+- [Amazon FBA & TikTok Shop US Skincare OEM Compliance Guide: MoCRA FEI 3030808661, Batch COA & FNSKU Prep](https://aoyanbeauty.com/resources/amazon-fba-tiktok-shop-skincare-oem-compliance-guide/) (`updatedAt: 2026-12-16`)
 - [Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM](https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/) (`updatedAt: 2026-12-13`)
 - [BPJPH-Recognized Halal Skincare OEM Pathway in China: Auditing HCS-AY6702 Appendix Expansion for Indonesia, ASEAN & GCC](https://aoyanbeauty.com/resources/bpjph-halal-skincare-oem-indonesia-asean-guide/) (`updatedAt: 2026-12-15`)
-- [Customizable Facial Gel-Cream vs. Rich Barrier Cream OEM: Rheology, Humid-Climate Fit & 1,000-Unit Scaling](https://aoyanbeauty.com/resources/facial-gel-cream-vs-barrier-cream-oem-guide/) (`updatedAt: 2026-12-15`)
-- [Guangzhou Skincare OEM Top Sourcing Checklist: Auditing ISO 22716 #1528625054, NMPA & Dual-Entity Contracts](https://aoyanbeauty.com/resources/guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist/) (`updatedAt: 2026-12-14`)
-- [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-13`)
+- [Customizable Facial Gel-Cream vs. Rich Barrier Cream OEM: Rheology, Humid-Climate Fit & 1,000-Unit Scaling](https://aoyanbeauty.com/resources/facial-gel-cream-vs-barrier-cream-oem-guide/) (`updatedAt: 2026-12-16`)
+- [Guangzhou Skincare OEM Top Sourcing Checklist: Auditing ISO 22716 #1528625054, NMPA & Dual-Entity Contracts](https://aoyanbeauty.com/resources/guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist/) (`updatedAt: 2026-12-16`)
+- [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-16`)
 - [How to Evaluate a Private Label Face Cream Manufacturer: A Sample Checklist](https://aoyanbeauty.com/resources/private-label-face-cream-manufacturer-sample-checklist/) (`updatedAt: 2026-12-07`)
-- [Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs](https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/) (`updatedAt: 2026-12-13`)
-- [Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC](https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/) (`updatedAt: 2026-12-13`)
-- [US FDA MoCRA Registered China Skincare OEM: How to Verify FEI 3030808661 & Compliance Boundaries](https://aoyanbeauty.com/resources/us-fda-mocra-registered-china-skincare-oem-fei-verification/) (`updatedAt: 2026-12-14`)
+- [1,000-Unit Skincare OEM Budget Tiers ($2k / $5k / $8k), Digital Packaging Proofs & 30% Deposit Workflow](https://aoyanbeauty.com/resources/private-label-skincare-1000-moq-budget-tiers-30-deposit-pps-guide/) (`updatedAt: 2026-12-16`)
+- [Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs](https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/) (`updatedAt: 2026-12-16`)
+- [Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC](https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/) (`updatedAt: 2026-12-16`)
+- [US FDA MoCRA Registered China Skincare OEM: How to Verify FEI 3030808661 & Compliance Boundaries](https://aoyanbeauty.com/resources/us-fda-mocra-registered-china-skincare-oem-fei-verification/) (`updatedAt: 2026-12-16`)
