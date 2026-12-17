@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "updatedAt": "2026-12-16",
   "brandName": "AOYAN",
   "tagline": "Prestige-Benchmark Skincare OEM & ODM Manufacturing",
@@ -99,7 +99,34 @@
       }
     ],
     "batchRetentionEn": "Every production batch is retained for 3.5 years with periodic stability checks for full traceability.",
-    "documentationSupportEn": "Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA)."
+    "documentationSupportEn": "Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA).",
+    "unitPriceRangesByCategoryEn": [
+      {
+        "categoryGroupEn": "Toners, Facial Mists & Cleansers",
+        "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+        "basisEn": "Indicative EXW/FOB Guangzhou unit price range at 1,000 units per SKU with standard neutral stock packaging and mature benchmark base (excludes bespoke mold tooling and international freight)."
+      },
+      {
+        "categoryGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+        "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+        "basisEn": "Indicative EXW/FOB Guangzhou unit price range at 1,000 units per SKU/shade depending on active concentration, UV filter track or bottle finish (excludes bespoke mold tooling and international freight)."
+      },
+      {
+        "categoryGroupEn": "High-Active Face Creams, Pro-Xylane Eye Care & Botanical Facial Oils",
+        "indicativeUnitPriceUsd1000Moq": "USD 2.50 - 5.20 / unit",
+        "basisEn": "Indicative EXW/FOB Guangzhou unit price range at 1,000 units per SKU reflecting concentrated active matrices and heavy-wall glass or airless vessels (excludes bespoke mold tooling and international freight)."
+      }
+    ],
+    "afterSalesPolicyEn": "Quality claims remain valid within 15 days after cargo receipt. Any suspected defect is cross-inspected against both the client-signed Pre-Production Sample (PPS) and AOYAN's 3.5-year retained batch sample; verified factory manufacturing defects that deviate from the approved PPS receive 100% free remanufacturing and replacement. To prevent ocean or air transit breakage, all bulk shipments pack in 5-ply reinforced export corrugated cartons with stretch-wrapped palletization plus 0.3%-0.5% complimentary spare pumps, caps, or mist actuators shipped alongside the order.",
+    "afterSalesWarranty": {
+      "claimWindowDays": 15,
+      "verificationProtocolEn": "Cross-check delivered goods against the dual-signed Pre-Production Sample (PPS) and AOYAN's 3.5-year batch retention room reference.",
+      "defectRemedyEn": "Confirmed factory manufacturing defects deviating from signed PPS specifications receive 100% free remanufacturing and replacement.",
+      "transitProtectionEn": "Export-grade 5-ply reinforced corrugated master cartons, stretch-wrapped palletization, and 0.3%-0.5% complimentary spare closures, pumps, or actuators included with every bulk order to cover logistics attrition."
+    },
+    "ndaAndIpProtectionEn": "A mutual Non-Disclosure Agreement (Mutual NDA) is executed prior to formula briefing, CAD drawing sharing, or blind-sample dispatch to legally protect brand identity, bespoke bottle blueprints, and proprietary formula specs.",
+    "customMoldToolingPolicyEn": "Zero-risk bespoke mold tooling workflow: (1) Complimentary 3D-printed physical prototype sample provided for ergonomics, neck finish, and visual sign-off before opening steel tooling; (2) Only a 30% mold deposit initiates steel mold fabrication after 3D prototype approval; (3) Remaining mold balance is settled only after formal T1 mold trials and sample bottles are 100% approved by the client prior to mass production.",
+    "complianceCostBoundaryEn": "Pre-cooperation fee transparency: AOYAN provides factory-held credentials (Yue Zhuang 20161103, TUV ISO 22716 #1528625054, US FDA MoCRA FEI 3030808661, BPJPH Halal HCS-AY6702) and per-order technical export files (full INCI, COA, MSDS, 45C stability summary) free of charge. External destination-market third-party lab testing or statutory government filings (such as EU CPSR/CPNP, UK SCPN, US OTC sunscreen testing, third-party clinical HRIPT/SPF studies, ASEAN BPOM/NPRA registration fees, or client-specific BPJPH Halal appendix expansion audit fees) are supported free of charge with lab samples and technical files, while statutory third-party lab/authority fees remain clearly disclosed upfront as client-borne expenses."
   },
   "anonymizedGroupTrackRecord": {
     "disclaimerEn": "Historical OEM/ODM production volumes delivered across our manufacturing group for brand clients (anonymized under client confidentiality; figures reflect cumulative shipped units through Oct 2024).",
@@ -238,6 +265,512 @@
       "inciFull": "Water, Hydroxypropyl Tetrahydropyrantriol, Glycerin, Cyclohexasiloxane, Butylene Glycol, Butyrospermum Parkii (Shea) Butter, Jojoba Esters, Squalane, C12-15 Alkyl Benzoate, PEG/PPG/Polybutylene Glycol-8/5/3 Glycerin, PEG-40 Stearate, Helianthus Annuus (Sunflower) Seed Wax, Glyceryl Stearate, Cyclopentasiloxane, Beeswax, PEG-100 Stearate, Propanediol, Octyldodecanol, Stearyl Alcohol, Polysilicone-11, Ammonium Polyacryloyldimethyl Taurate, Steareth-20, Acrylamide/Sodium Acryloyldimethyltaurate Copolymer, Phenoxyethanol, Isohexadecane, Alcohol, Dimethiconol, PEG-60 Sorbitan Stearate, Sodium Benzoate, CI 77891, Polyglyceryl-3, Acacia Decurrens Flower Wax, Synthetic Fluorphlogopite, Rosa Damascena Flower Oil, Polysorbate 80, BHT, Tocopheryl Acetate, Panthenol, Disodium EDTA, Sorbitan Oleate, 1,2-Hexanediol, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Zea Mays (Corn) Germ Oil, Oryza Sativa (Rice) Bran Oil, CI 77491, Tin Oxide, Tocopherol, CI 19140, Fragrance."
     }
   ],
+  "catalogProducts": [
+    {
+      "refId": "1601928465701",
+      "slug": "multi-effect-lotion-5701",
+      "canonicalUrl": "https://aoyanbeauty.com/products/multi-effect-lotion-5701/",
+      "nameEn": "Multi Effect Lotion",
+      "categoryEn": "Creams & lotions",
+      "standardVolume": "100ml / 120ml / 125ml / 150ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A multi-benefit daily facial emulsion balancing hydration, skin comfort, and supple smoothness in a refined 125ml format. Built on our vacuum-emulsification platform for uniform particle size and smooth all-season wear.",
+      "keyIngredientsSpecEn": [
+        "Balanced humectant and emollient matrix designed for daily moisture comfort and soft-looking texture.",
+        "Gentle soothing emulsion profile crafted to pair smoothly over active serums without pilling.",
+        "Uniform droplet dispersion via 0.5T / 1.5T / 5T vacuum emulsifiers for consistent batch stability.",
+        "Ready for neutral-vessel rebranding or bespoke active additions (ceramides, peptides, botanicals)."
+      ],
+      "targetScenariosEn": [
+        "Europe & UK Daily Emulsion Lines",
+        "North America Clean-Feel Moisturizers",
+        "Latin America & Spain Pharmacies / DTC",
+        "Hospitality & Spa Retail Kits"
+      ],
+      "usageLimitationsEn": [
+        "Lacks the deep petrolatum/wax lock needed for extreme freezing dry skin; also too milky for consumers insisting on completely oil-free water gels.",
+        "Do not fill into narrow-neck flip-top bottles without dip-tube/pump unless viscosity is intentionally thinned under 3,500 mPa·s.",
+        "125ml unit fill creates higher ocean/air freight volume than 20ml-30ml serums; account for shipping weight in retail pricing."
+      ]
+    },
+    {
+      "refId": "1601928816417",
+      "slug": "5x-ceramide-moisture-gel-6417",
+      "canonicalUrl": "https://aoyanbeauty.com/products/5x-ceramide-moisture-gel-6417/",
+      "nameEn": "5X Ceramide Moisture Gel",
+      "categoryEn": "Gels",
+      "standardVolume": "30g / 50g / 60g",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "An oil-light, refreshing 5X Ceramide and Hyaluronic Acid barrier gel engineered to cushion dehydrated skin without heavy occlusion. Ideal for humid climates, acne-prone routines, and oil-control skincare brands.",
+      "keyIngredientsSpecEn": [
+        "5-Ceramide barrier-support complex paired with Hyaluronic Acid humectants for moisture-barrier comfort.",
+        "Water-burst rheology prevents stickiness or congestion in high-humidity conditions.",
+        "Pairs smoothly with niacinamide, centella, or SPF 50 daytime layering.",
+        "Customizable jar formats, color tints (aqua/clear/white), and clean-label scent-free tracks."
+      ],
+      "targetScenariosEn": [
+        "Southeast Asia (BPOM / NPRA / Thai FDA Track)",
+        "Latin America Tropical & Coastal Skincare",
+        "US & EU Oily / Combination Barrier Lines",
+        "Post-Sun Soothing Collections"
+      ],
+      "usageLimitationsEn": [
+        "Too lightweight for ultra-dry desert climates, severely flaking barrier-compromised skin, or dehydrated mature cheeks needing heavy plant butter.",
+        "Do not fill into narrow-neck lotion pumps-yield-stress gel traps air pockets; use wide-mouth jars or wide-orifice tubes.",
+        "Must use well-sealed PP inner disc gaskets to prevent water evaporation in dry warehouses; standard lead window is 30-45 days."
+      ]
+    },
+    {
+      "refId": "1601929047707",
+      "slug": "symwhite-377-serum-7707",
+      "canonicalUrl": "https://aoyanbeauty.com/products/symwhite-377-serum-7707/",
+      "nameEn": "SymWhite 377 Serum",
+      "categoryEn": "Serums & essences",
+      "standardVolume": "15ml / 20ml / 30ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A targeted tone-evening and radiance serum centered on Phenylethyl Resorcinol (SymWhite 377) paired with humectant hydration. Built for brands seeking an effective uneven-tone solution strictly aligned with cosmetic radiance labeling rules.",
+      "keyIngredientsSpecEn": [
+        "Powered by Phenylethyl Resorcinol (SymWhite 377) to promote a brighter, more even-looking complexion.",
+        "Balanced moisture matrix minimizes dryness while maximizing smooth application feel.",
+        "Engineered to comply with regulatory labeling boundaries (tone-evening and radiance cosmetic positioning using permitted brightening actives).",
+        "Packaged in UV-shielding glass droppers or airless pumps to help maintain active color stability."
+      ],
+      "targetScenariosEn": [
+        "Southeast Asia Tone-Evening Serums",
+        "Europe & UK Radiance Collections (within Cosmetic Limits)",
+        "Latin America Brightening & Daily Glow Retail",
+        "North America DTC & Amazon Hero Serum SKUs"
+      ],
+      "usageLimitationsEn": [
+        "Avoid layering with strong high-% L-ascorbic acid or benzoyl peroxide routines on reactive skin; AM routine must add sunscreen.",
+        "Strictly prohibit clear transparent flint glass bottles-direct sunlight causes gradual Phenylethyl Resorcinol yellowing; UV amber glass or opaque airless is required.",
+        "Must stick strictly to cosmetic tone-evening and surface-radiance claims (avoid drug-style depigmentation claims); opaque airless pumps add slightly to Tier 1 vessel cost."
+      ]
+    },
+    {
+      "refId": "1601928417826",
+      "slug": "retinol-moisturizer-7826",
+      "canonicalUrl": "https://aoyanbeauty.com/products/retinol-moisturizer-7826/",
+      "nameEn": "Retinol Moisturizer",
+      "categoryEn": "Creams & lotions",
+      "standardVolume": "20g / 30g / 50g",
+      "priceTierGroupEn": "High-Active Face Creams, Pro-Xylane Eye Care & Botanical Facial Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 2.50 - 5.20 / unit",
+      "coreFunctionEn": "A gentle nighttime skin-renewal moisturizer combining Retinol with buffered emollient hydration in a convenient 20g entry jar or travel-ready format. Engineered to help soften the appearance of fine lines and rough texture while supporting barrier comfort.",
+      "keyIngredientsSpecEn": [
+        "Balanced Retinol concentration calibrated for gradual consumer tolerability and visibly smoother texture.",
+        "Humectant and lipid cushioning offsets dryness commonly associated with retinoid creams.",
+        "Manufactured under nitrogen/vacuum emulsification to help protect retinoid integrity during bulk production.",
+        "Retinol strength verifiable per destination regulation (including EU Regulation 2024/990 0.3% face limit awareness)."
+      ],
+      "targetScenariosEn": [
+        "EU & UK Markets (Configurable to 0.3% Max Face Retinol Rules)",
+        "North America Pro-Aging Night Cream SKUs",
+        "Latin America & Spain Night-Repair Lines",
+        "Starter 20g Discovery & Subscription Box Formats"
+      ],
+      "usageLimitationsEn": [
+        "Strictly nighttime routine only; unsuitable for oily humid T-zones looking for watery daytime gel or broken skin barriers.",
+        "Do not specify clear transparent jars or unlined cardboard caps-exposure to air degrades retinol color stability quickly; choose airless press jars or opaque tubes.",
+        "Subject to EU 2024/996 <=0.3% facial retinol ceiling and mandatory Vitamin A consumer notice; opaque airless press jars run higher unit cost than standard jars."
+      ]
+    },
+    {
+      "refId": "1601929153157",
+      "slug": "retinol-serum-3157",
+      "canonicalUrl": "https://aoyanbeauty.com/products/retinol-serum-3157/",
+      "nameEn": "Retinol Serum",
+      "categoryEn": "Serums & essences",
+      "standardVolume": "15ml / 20ml / 30ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A fast-absorbing Retinol facial serum formulated for visibly refined skin texture, suppleness, and luminous smoothness. Delivers streamlined nighttime renewal that layers effortlessly under barrier moisturizers.",
+      "keyIngredientsSpecEn": [
+        "Retinol system paired with hydrating humectants to promote smoother-looking skin tone and fine-line comfort.",
+        "Vacuum-controlled mixing limits oxygen exposure during manufacturing.",
+        "Configurable active percentages for EU/UK, US, ASEAN, and Latin American rules.",
+        "Compatible with UV-amber droppers or 15ml-30ml airless serum bottles."
+      ],
+      "targetScenariosEn": [
+        "North America & Canada Smoothing & Firming-Look Serum Retailers",
+        "EU & UK Compliant Nighttime Retinol Programs",
+        "Latin America & Spain Aesthetic Clinic Retail",
+        "Multi-SKU Serum Sets (pairing with AM Vitamin C or Ceramides)"
+      ],
+      "usageLimitationsEn": [
+        "Not for morning unshielded sun wear, compromised skin barriers, rosacea flares, or consumers advised against retinoids during pregnancy.",
+        "Strictly prohibit clear flint glass or open screw jars-UV light and headspace oxygen rapidly degrade unshielded retinol; opaque airless or dark amber is mandatory.",
+        "EU Regulation 2024/996 caps face leave-on cosmetics at <=0.3% Retinol Equivalents and mandates vitamin A warning labeling; high-barrier airless pumps cost more than open jars."
+      ]
+    },
+    {
+      "refId": "1601929788975",
+      "slug": "sunscreen-lotion-8975",
+      "canonicalUrl": "https://aoyanbeauty.com/products/sunscreen-lotion-8975/",
+      "nameEn": "Sunscreen Lotion",
+      "categoryEn": "Sun care",
+      "standardVolume": "30ml / 40ml / 50ml / 60ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A water-light, fast-setting SPF 50 sunscreen lotion featuring botanical soothing extracts (Golden Chamomile and Cactus) with a transparent, zero-white-cast dry-down. Developed strictly along Dual Regulatory Tracks separating US FDA OTC Monograph UV filters from EU/UK/ASEAN photostable cosmetic UV filters.",
+      "keyIngredientsSpecEn": [
+        "Dual Regulatory Architecture: Track A (US FDA OTC Monograph filters) vs. Track B (EU/UK/ASEAN/LATAM photostable cosmetic filters).",
+        "Botanical calming support (Chrysanthellum Indicum / Golden Chamomile & Opuntia / Cactus extracts) to comfort sun-exposed skin.",
+        "Breathable film-forming system leaves zero white residue across diverse skin tones.",
+        "Supports third-party in-vivo / in-vitro SPF 50 & UVA validation protocols per target country."
+      ],
+      "targetScenariosEn": [
+        "Southeast Asia, Spain & LATAM (Track B Cosmetic UV Notification)",
+        "Europe & UK (Track B ISO 24444 / ISO 24443 Compliant)",
+        "United States (Track A OTC Drug Monograph Pathway Required)",
+        "Sport, Outdoor & Daily Primer-Sunscreen Hybrid Brands"
+      ],
+      "usageLimitationsEn": [
+        "Must reapply every 2 hours in high sweat/swim conditions unless specifically upgraded & water-resistance tested (40/80 min); oily skin should specify dry-touch Track B.",
+        "Strictly prohibit clear transparent glass or reactive metal pumps-UV filters and emulsion pigments destabilize under sunlight and iron ions; opaque UV-barrier HDPE/PP is mandatory.",
+        "US sales fall under FDA OTC Drug rules requiring US Drug Establishment/NDC compliance and extra stability time (do NOT expect 30-day Tier 1 delivery or ~$2,000 budget)."
+      ]
+    },
+    {
+      "refId": "1601928723832",
+      "slug": "moisturizing-essence-water-3832",
+      "canonicalUrl": "https://aoyanbeauty.com/products/moisturizing-essence-water-3832/",
+      "nameEn": "Moisturizing Essence Water",
+      "categoryEn": "Toners & mists",
+      "standardVolume": "100ml / 120ml / 150ml / 200ml",
+      "priceTierGroupEn": "Toners, Facial Mists & Entry Personal Care",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEn": "A generously sized 150ml daily soothing essence toner formulated for gentle hydration, post-cleanse comfort, and balanced skin-barrier maintenance across all skin types.",
+      "keyIngredientsSpecEn": [
+        "Multi-humectant moisture-binding architecture immediately refreshes tight, post-wash skin.",
+        "Soothing botanical-compatible base designed for sensitive and daily-barrier routines.",
+        "0.5T-5T EDI ultra-pure water manufacturing guarantees crisp visual clarity.",
+        "Ideal entry SKU paired alongside Multi Effect Lotion (Ref 1601928465701) as a cohesive 2-step line."
+      ],
+      "targetScenariosEn": [
+        "Europe & UK Sensitive-Skin Toner Lines",
+        "North America Glass-Skin Layering Routines",
+        "Southeast Asia Daily Hydrating Toners",
+        "Latin America & Spain Spa / Facial Prep Retail"
+      ],
+      "usageLimitationsEn": [
+        "Does not supply occlusive ceramides or oils; dry mature complexions still need an emulsion or cream afterward.",
+        "Do not fill into micro-fine mist pumps-added humectant slip and mild viscosity cause coarse jet spitting rather than mist.",
+        "150ml-200ml glass vessels increase outbound carton gross weight significantly compared with 30ml serums."
+      ]
+    },
+    {
+      "refId": "1601929597124",
+      "slug": "niacinamide-clay-mask-stick-7124",
+      "canonicalUrl": "https://aoyanbeauty.com/products/niacinamide-clay-mask-stick-7124/",
+      "nameEn": "Niacinamide Clay Mask Stick",
+      "categoryEn": "Masks",
+      "standardVolume": "35g / 40g / 45g twist-up stick",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A solid, twist-up mineral clay mask stick combining Kaolin purifying clays with Niacinamide for smooth, mess-free application. Engineered not to crack uncomfortably tight while lifting excess surface oil and debris.",
+      "keyIngredientsSpecEn": [
+        "Dual purifying action pairing fine mineral clay adsorption with Niacinamide skin-smoothing care.",
+        "Hot-pour twist-up stick filling precision prevents air voids and preserves moisture retention inside the cap.",
+        "Mess-free solid format removes messy fingers or separate brush tools - ideal for travel & DTC unboxing.",
+        "Colorclay tone customizable (soft green matcha, volcanic gray, rose kaolin, or pale ivory)."
+      ],
+      "targetScenariosEn": [
+        "Global Social Commerce & TikTok Shop Hero SKUs",
+        "Southeast Asia Oil-Control & Pore Care Collections",
+        "US & EU Gen-Z / Travel-Friendly Wash-Off Masks",
+        "Latin America Mass-Masstige Skincare Chains"
+      ],
+      "usageLimitationsEn": [
+        "Not recommended for severely dry, flaky, wind-burned cheeks or sensitized post-retinoid skin; keep to T-zone 1-2x weekly.",
+        "Strictly requires an airtight internal inner-lid over the clay tip plus tight twist-base tolerances-missing inner lids dry and crack clay sticks inside 60 days.",
+        "Hot-pour solid sticks require different filling lines than liquid jars; avoid shipping unpackaged sticks in >45°C non-insulated vans without 45°C validation."
+      ]
+    },
+    {
+      "refId": "1601928991839",
+      "slug": "5x-ceramide-toner-1839",
+      "canonicalUrl": "https://aoyanbeauty.com/products/5x-ceramide-toner-1839/",
+      "nameEn": "5X Ceramide Toner",
+      "categoryEn": "Toners & mists",
+      "standardVolume": "100ml / 120ml / 150ml",
+      "priceTierGroupEn": "Toners, Facial Mists & Entry Personal Care",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEn": "A soothing barrier-support facial toner combining five ceramide species with calming humectants to visibly settle surface redness-look and replenish post-cleansing moisture comfort.",
+      "keyIngredientsSpecEn": [
+        "5-Ceramide lamellar-compatible system helps comfort reactive-looking, dry, or tight facial skin.",
+        "Supports microbiome-friendly hydration balance before targeted serums.",
+        "Minimalist, alcohol-free cosmetic toner direction available for sensitive-skin lines.",
+        "Part of our coordinated 5X Ceramide Trilogy (Toner 1839 + Serum 2321 + Moisture Gel 6417)."
+      ],
+      "targetScenariosEn": [
+        "Dermocosmetic & Sensitive-Skin Specialist Brands",
+        "Southeast Asia Barrier-First K-Beauty Inspired Lines",
+        "Europe & UK Fragrance-Free Barrier Collections",
+        "Post-Exfoliation Routine Bundles (Retinol / AHA Partner SKU)"
+      ],
+      "usageLimitationsEn": [
+        "Lacks sealing lipids to hold hydration alone over 8 hours in dry winter air or post-exfoliation dryness.",
+        "Do not pair with ultra-fine aerosol mist valves-residual trace ceramides clog sub-0.2mm mist orifices over time.",
+        "Shipping 150ml liquid glass adds air-freight cost versus 30ml serums; budget sea freight or lightweight PETG for Tier 1."
+      ]
+    },
+    {
+      "refId": "1601929062321",
+      "slug": "5x-ceramide-serum-2321",
+      "canonicalUrl": "https://aoyanbeauty.com/products/5x-ceramide-serum-2321/",
+      "nameEn": "5X Ceramide Serum",
+      "categoryEn": "Serums & essences",
+      "standardVolume": "20ml / 30ml / 50ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A concentrated 5X Ceramide barrier-support serum engineered to lock in moisture, comfort stressed skin, and refine the appearance of uneven texture and enlarged-looking pores.",
+      "keyIngredientsSpecEn": [
+        "Multi-ceramide complex reinforces skin surface lipid harmony and visibly calms dry roughness.",
+        "Refined non-comedogenic emulsion viscosity avoids clogging or heavy film under sunscreen.",
+        "Customizable pairing with Niacinamide, Ectoin, or Hyaluronic Acid boosters.",
+        "Available in glass droppers or high-barrier 30ml airless pump bottles."
+      ],
+      "targetScenariosEn": [
+        "US & EU Barrier-Repair Skincare Leaders",
+        "Southeast Asia Daily Hydration & Pore Care Brands",
+        "Spain & LATAM Dermocosmetic Pharmacy Brands",
+        "Subscription & Bundle Hero Conditioning Serum"
+      ],
+      "usageLimitationsEn": [
+        "Insufficient solo moisture for sub-zero arid winters or severely cracked wind-chapped skin; must pair with an occlusive moisturizer.",
+        "Avoid metal ball-roller pens or ultra-narrow needles that shear lamellar ceramide droplets; stick to calibrated droppers or 0.35ml treatment pumps.",
+        "Cannot carry therapeutic or dermatological drug claims under EU/US cosmetic definitions; stock 30ml custom sprays need 25-30 days bottle procurement."
+      ]
+    },
+    {
+      "refId": "1601929619731",
+      "slug": "glacier-facial-spray-9731",
+      "canonicalUrl": "https://aoyanbeauty.com/products/glacier-facial-spray-9731/",
+      "nameEn": "Glacier Facial Spray",
+      "categoryEn": "Toners & mists",
+      "standardVolume": "50ml / 100ml / 120ml / 150ml",
+      "priceTierGroupEn": "Toners, Facial Mists & Entry Personal Care",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEn": "An ultra-fine soothing facial mist designed to instantly soften dry skin, calm tight post-sun or travel discomfort, and prep skin between routine steps without disrupting makeup.",
+      "keyIngredientsSpecEn": [
+        "Mineral-inspired aqueous soothing profile refreshes skin during heat, travel, or post-cleanse.",
+        "Engineered to pair with high-precision European-style micro-mist nozzles for even cloud dispersion.",
+        "100% EDI ultra-pure water platform undergoes strict microbiological filtration QC.",
+        "Suitable for pump mist glass/PET bottles or Bag-on-Valve (BOV) aerosol sourcing."
+      ],
+      "targetScenariosEn": [
+        "Post-Sun, Travel & Gym Skincare Lines",
+        "Southeast Asia Cooling Summer Mists",
+        "EU & US Makeup-Prep / Setting Mist Extensions",
+        "Spa & Aesthetic Recovery Aftercare Mists"
+      ],
+      "usageLimitationsEn": [
+        "Evaporates cleanly but cannot replace an emollient cream; in bone-dry winter wind, bare mist without moisturizer feels tight once dry.",
+        "Strictly incompatible with thick hyaluronic gels or opaque ceramide milks that jam micro-mist actuators; high-water base demands robust broad-spectrum preservative QC.",
+        "Does NOT use pressurized LPG/nitrogen aerosol cans (uses mechanical non-pressurized fine mist pump-easier air-cargo safety compliance)."
+      ]
+    },
+    {
+      "refId": "1601929663143",
+      "slug": "astaxanthin-serum-3143",
+      "canonicalUrl": "https://aoyanbeauty.com/products/astaxanthin-serum-3143/",
+      "nameEn": "Astaxanthin Serum",
+      "categoryEn": "Serums & essences",
+      "standardVolume": "20ml / 30ml / 50ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A visibly radiant antioxidant facial serum powered by Astaxanthin to help defend skin look against environmental stressors, dullness, and dryness lines. Delivers refined slip in crystal-clear dropper vessels that showcase its signature jewel-like hue.",
+      "keyIngredientsSpecEn": [
+        "Bio-derived Astaxanthin antioxidant complex helps revitalize dull-looking, tired complexions.",
+        "Clear stability engineering preserves vibrant visual hue without artificial staining on skin.",
+        "Can be co-formulated with Vitamin E, Niacinamide, or Peptides for multi-pathway defense.",
+        "Showcases visually inside flint crystal-clear heavy glass droppers or airless bottles."
+      ],
+      "targetScenariosEn": [
+        "Urban Anti-Fatigue & Antioxidant Skincare Brands",
+        "Europe, UK & US Pre-Sunscreen AM Serum Lines",
+        "Latin America & Spain Bright-Glow Hero SKUs",
+        "Marketplace DTC Brands Seeking High Visual Appeal"
+      ],
+      "usageLimitationsEn": [
+        "Not ideal for buyers wanting completely colorless drops or brands unable to educate users that natural orange color comes from microalgae, not synthetic dye.",
+        "Strictly prohibit un-tinted clear glass in direct retail display windows-UV exposure bleaches natural astaxanthin hue rapidly; use UV-amber, dark-coated glass, or opaque airless bottles.",
+        "White cotton collars or pillowcases can pick up temporary tint if excess drops stay wet; advise dry-down wait and budget UV-shielded bottles."
+      ]
+    },
+    {
+      "refId": "1601929643048",
+      "slug": "centella-asiatica-essence-3048",
+      "canonicalUrl": "https://aoyanbeauty.com/products/centella-asiatica-essence-3048/",
+      "nameEn": "Centella Asiatica Essence",
+      "categoryEn": "Serums & essences",
+      "standardVolume": "30ml / 50ml / 100ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A calming botanical Centella Asiatica (Cica) facial essence serum engineered to soothe reactive-looking, dry, or post-sun skin and reinforce daily moisture comfort. Pairs translucent clean-beauty appeal with fast-absorbing hydration.",
+      "keyIngredientsSpecEn": [
+        "Concentrated Centella Asiatica (Cica) botanical soothing system helps calm visible redness and surface sensitivity.",
+        "Humectant hydration layer relieves dry discomfort without pore-clogging oils.",
+        "Minimalist, fragrance-free friendly configuration ideal for sensitive and gentle-care cosmetic positioning.",
+        "Pairs naturally with our Niacinamide, 5X Ceramide, or SPF 50 lines for complete calming collections."
+      ],
+      "targetScenariosEn": [
+        "Sensitive-Skin & Redness-Calming Skincare Brands",
+        "Southeast Asia Cooling Cica & Acne-Prone Lines",
+        "Europe, UK & Spain Clean Minimalist Botanical Brands",
+        "North America Post-Sun & Barrier Soothing Sets"
+      ],
+      "usageLimitationsEn": [
+        "Too thin to replace an emollient winter moisturizer on dry, mature, or barrier-stripped cheeks without cream follow-up.",
+        "Water-rich botanical extracts discolor slightly if packed in leaky clear plastic caps exposed to direct heat-use tinted PETG or frosted glass.",
+        "Must market as skin soothing/comforting cosmetic essence (cannot claim rosacea treatment or post-surgery wound healing drugs)."
+      ]
+    },
+    {
+      "refId": "1601929551469",
+      "slug": "lavender-emulsion-1469",
+      "canonicalUrl": "https://aoyanbeauty.com/products/lavender-emulsion-1469/",
+      "nameEn": "Lavender Emulsion",
+      "categoryEn": "Creams & lotions",
+      "standardVolume": "60ml / 100ml / 120ml / 150ml",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A soothing botanical facial emulsion infused with refined French-style lavender calming aromatics and moisture-balancing emollients. Crafted for evening wind-down skincare lines, spa collections, and gentle daily hydration.",
+      "keyIngredientsSpecEn": [
+        "Calming French-lavender botanical direction designed for nighttime relaxation and sensory comfort.",
+        "Lightweight emulsion balance avoids greasiness while visibly smoothing dry, dull patches.",
+        "Available in natural essential-oil scent or soft hypoallergenic floral tuning.",
+        "Showcased in sleek frosted lilac/white cylindrical pump bottles for boutique retail appeal."
+      ],
+      "targetScenariosEn": [
+        "Boutique Spa, Wellness & Aromatherapy Skincare Brands",
+        "Europe, UK & Spain Natural-Inspired Evening Lines",
+        "North America Sleep-Ritual Moisturizers",
+        "Gift Sets & Duty-Free Hospitality Collections"
+      ],
+      "usageLimitationsEn": [
+        "Not suitable for fragrance-allergic consumers, ultra-reactive post-peel skin, or strict fragrance-free clinical channels.",
+        "Natural lavender aromatics soften slightly over time in gas-permeable LDPE plastic-glass or barrier PETG preserves top notes best.",
+        "Must declare aromatic allergens such as Linalool / Limonene per EU Cosmetics Regulation Annex III thresholds on outer cartons."
+      ]
+    },
+    {
+      "refId": "1601929025234",
+      "slug": "arctic-ice-algae-skin-care-5234",
+      "canonicalUrl": "https://aoyanbeauty.com/products/arctic-ice-algae-skin-care-5234/",
+      "nameEn": "Arctic Ice Algae Cream",
+      "categoryEn": "Creams & lotions",
+      "standardVolume": "30g / 50g",
+      "priceTierGroupEn": "High-Active Face Creams, Pro-Xylane Eye Care & Botanical Facial Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 2.50 - 5.20 / unit",
+      "coreFunctionEn": "A prestige-tier marine algae moisture cream crafted to deliver comforting nourishment, barrier resilience, and visibly supple smoothness. Showcases clean frosted jar elegance suited for luxury spa and department-store skincare positioning.",
+      "keyIngredientsSpecEn": [
+        "Marine algae botanical system supports lasting skin hydration and supple barrier softness.",
+        "Smooth vacuum-homogenized emulsion delivers department-store sensory quality at factory-direct cost.",
+        "Pairs seamlessly with our LT22L16C Marine Ferment Toner and LT23L23A Barrier Cream architecture.",
+        "Heavy-wall frosted cream jar presentation elevates immediate shelf value."
+      ],
+      "targetScenariosEn": [
+        "Luxury Spa & Department-Store Private Label Lines",
+        "North America & Northern Europe Anti-Dryness Moisturizers",
+        "Spain, LATAM & Middle East Prestige Barrier Creams",
+        "Flagship Hero Cream for Multi-SKU Brand Launches"
+      ],
+      "usageLimitationsEn": [
+        "Too heavy and occlusive for humid daytime summer wear, acne-congested skin, or high-sebum teenage routines.",
+        "Unsuitable for narrow lotion pumps or thin LDPE flip tubes-high viscosity impairs evacuation and leaves >12% residue.",
+        "50g heavy-wall glass jars carry higher parcel weight; shipping glass pallet protection adds lead buffer inside the 30-45d cycle."
+      ]
+    },
+    {
+      "refId": "1601930159132",
+      "slug": "bifida-ferment-sheet-mask-9132",
+      "canonicalUrl": "https://aoyanbeauty.com/products/bifida-ferment-sheet-mask-9132/",
+      "nameEn": "Bifida Ferment Sheet Mask",
+      "categoryEn": "Masks",
+      "standardVolume": "25ml / 28ml / 30ml per single sachet (5pc or 10pc boxes)",
+      "priceTierGroupEn": "Serums, Lotions, Sun Care, Sheet/Clay Masks & Shimmer Body Oils",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEn": "A deeply hydrating and radiance-boosting facial sheet mask saturated in soothing Bifida Ferment Lysate essence. Packaged in sleek matte barrier-foil pouches with customizable sheet membrane materials (Tencel, hydrogel, or bio-cellulose options).",
+      "keyIngredientsSpecEn": [
+        "Powered by Bifida Ferment Lysate fermentation essence to soothe, hydrate, and brighten dull-looking complexions.",
+        "Engineered to pair smoothly with customizable 25ml-30ml pouch essence fill volumes.",
+        "Multiple mask-cloth substrates available: ultra-thin Tencel, silk-fiber, charcoal black, or vegan hydrogel.",
+        "High-barrier aluminum-laminated matte foil sachet protects formula freshness across long-distance export."
+      ],
+      "targetScenariosEn": [
+        "Southeast Asia Sheet Mask High-Velocity Retail",
+        "US & EU Probiotic / Ferment Beauty Subscriptions",
+        "Spain & LATAM Spa / Pharmacy Mask Packs",
+        "Promotional GWP & Travel Retail Kits"
+      ],
+      "usageLimitationsEn": [
+        "Single-use sachet generates higher foil waste per application than multi-use bottles; not suited to ultra-minimal zero-waste refill positioning.",
+        "Direct multi-color rotogravure pouch printing requires factory film MOQs often above 10,000 pouches-small 1,000-3,000 runs use digital short-run print or labeled blank foil pouches.",
+        "Strict heat-seal seam inspection is mandatory to guarantee 36-month moisture retention; budget copper/digital pouch setup separately if skipping blank pouches."
+      ]
+    },
+    {
+      "refId": "1601937709268",
+      "slug": "strawberry-milk-hand-cream-9268",
+      "canonicalUrl": "https://aoyanbeauty.com/products/strawberry-milk-hand-cream-9268/",
+      "nameEn": "Strawberry Milk Hand Cream",
+      "categoryEn": "Hand care",
+      "standardVolume": "30g / 50g / 75g squeeze tubes",
+      "priceTierGroupEn": "Toners, Facial Mists & Entry Personal Care",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEn": "A playful yet performance-driven daily hand cream combining 5-layer Ceramides and Hyaluronic Acid with a soft strawberry-milk fragrance profile. Engineered inside our 2.4M+ unit hand-cream production group to absorb cleanly with zero keyboard-smearing grease.",
+      "keyIngredientsSpecEn": [
+        "5-Layer Ceramide & Hyaluronic Acid complex hydrates dry, frequently washed hands and protects skin comfort.",
+        "Proven manufacturing heritage: our group has delivered 2.40M+ fragranced hand creams with 100k+/month peak capacity.",
+        "Custom fragrance flexibility (Strawberry Milk, Matcha, Rose, Coconut, Shea, or Fragrance-Free).",
+        "Clean aluminum-barrier or soft PE tubes in travel 30ml to desk-ready 75ml formats."
+      ],
+      "targetScenariosEn": [
+        "Seasonal Gift Sets, Pharmacy & Lifestyle Retail",
+        "North America & Europe Desk / Travel Hand Creams",
+        "Southeast Asia & LATAM Boutique Fragrance Hand Care",
+        "Private Label Multi-Scent Hand Cream Collections"
+      ],
+      "usageLimitationsEn": [
+        "Designed for pleasant daytime non-greasy typing-not intense overnight ointment occlusion for severely bleeding winter knuckles.",
+        "Do not fill into rigid narrow glass bottles or dropper vials; medium-thick hand cream requires collapsible aluminum or soft laminated PE tubes.",
+        "Sweet gourmand scents must still pass EU fragrance allergen disclosures; printed multi-scent tube MOQs may split across scents under negotiation."
+      ]
+    },
+    {
+      "refId": "1601934411465",
+      "slug": "moisturizing-lip-balm-1465",
+      "canonicalUrl": "https://aoyanbeauty.com/products/moisturizing-lip-balm-1465/",
+      "nameEn": "Moisturizing Lip Balm",
+      "categoryEn": "Lip care",
+      "standardVolume": "4g / 10g / 15g tubes or 12g jars",
+      "priceTierGroupEn": "Toners, Facial Mists & Entry Personal Care",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEn": "A comforting botanical daily lip balm crafted to soften dry, flaky lips with silky shine and zero sticky wax drag. Available in translucent natural tint, clear overnight-repair finish, or custom flavor/shade variants.",
+      "keyIngredientsSpecEn": [
+        "Botanical oil and emollient blend helps restore smooth comfort to dry, chapped-looking lips.",
+        "Food-grade aromatic sweetness and flavor options (vanilla, berry, mint, citrus, or unscented).",
+        "Configurable from crystal-clear daily balm to sheer buildable natural lip tints.",
+        "Backed by our group's 3.00M+ cumulative unit track record in precision beauty and lip formats."
+      ],
+      "targetScenariosEn": [
+        "Gen-Z & DTC Lip Care / Lip Glaze Collections",
+        "Europe, UK & US Vegan-Friendly Lip Care Lines",
+        "Spain, LATAM & ASEAN Checkout-Counter Beauty SKUs",
+        "Multi-Flavor Lip Care Discovery Packs"
+      ],
+      "usageLimitationsEn": [
+        "Glossy cushion balm softens slightly above 42°C and is not engineered as a rigid matte high-wax bullet lipstick.",
+        "Strictly prohibit dermal skin perfumes that taste bitter on lip contact, and avoid dyes not approved for lip/mucous membrane safety (e.g., EU/US FD&C checks).",
+        "Declares separately under HS 3304.10 on commercial invoices; custom flavor variations require 1,000 units per flavor/shade variant."
+      ]
+    }
+  ],
   "technicalGuidesIndex": [
     {
       "slug": "amazon-fba-tiktok-shop-skincare-oem-compliance-guide",
@@ -259,6 +792,13 @@
       "targetKeyword": "bpjph halal skincare oem manufacturer china indonesia appendix hcs-ay6702",
       "canonicalUrl": "https://aoyanbeauty.com/resources/bpjph-halal-skincare-oem-indonesia-asean-guide/",
       "updatedAt": "2026-12-15"
+    },
+    {
+      "slug": "custom-skincare-packaging-3d-mold-nda-after-sales-warranty-guide",
+      "title": "Custom Skincare Packaging Molds (Free 3D Sample + 30% Tooling Deposit), Mutual NDA, Pre-Cooperation Fee Boundaries & 15-Day After-Sales Warranty",
+      "targetKeyword": "custom skincare mold 3d sample 30 deposit nda after sales warranty china oem",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/custom-skincare-packaging-3d-mold-nda-after-sales-warranty-guide/",
+      "updatedAt": "2026-12-16"
     },
     {
       "slug": "facial-gel-cream-vs-barrier-cream-oem-guide",
