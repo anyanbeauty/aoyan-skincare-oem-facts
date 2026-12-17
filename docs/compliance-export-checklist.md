@@ -30,11 +30,21 @@ Official compliance reference for [https://aoyanbeauty.com/](https://aoyanbeauty
 - **Export Support:** Full INCI lists, COA, MSDS, and stability test reports are available to support client-led destination-market filings (EU CPNP/PIF, UK SCPN, US MoCRA, ASEAN/BPOM/NPRA/Thai FDA).
 - **Batch Retention:** Every production batch is retained for 3.5 years with periodic stability checks for full traceability.
 
+## Pre-Cooperation Compliance & Third-Party Testing Cost Boundary
+
+Pre-cooperation fee transparency: AOYAN provides factory-held credentials (Yue Zhuang 20161103, TUV ISO 22716 #1528625054, US FDA MoCRA FEI 3030808661, BPJPH Halal HCS-AY6702) and per-order technical export files (full INCI, COA, MSDS, 45C stability summary) free of charge. External destination-market third-party lab testing or statutory government filings (such as EU CPSR/CPNP, UK SCPN, US OTC sunscreen testing, third-party clinical HRIPT/SPF studies, ASEAN BPOM/NPRA registration fees, or client-specific BPJPH Halal appendix expansion audit fees) are supported free of charge with lab samples and technical files, while statutory third-party lab/authority fees remain clearly disclosed upfront as client-borne expenses.
+
+| Fee Category | Who Bears Cost | What AOYAN Provides Free of Charge |
+|---|---|---|
+| Facility Credentials & Order Export Files | Factory Included (`USD 0` extra) | `Yue Zhuang 20161103`, TUV ISO 22716 `#1528625054`, US FDA MoCRA `FEI 3030808661`, BPJPH Halal `HCS-AY6702` copy, full INCI, batch COA, MSDS, and 45C stability summary |
+| Destination-Market Statutory Filings & External Lab Tests | Client-Borne (Disclosed Upfront) | Complimentary lab test samples and complete technical files to support client-funded EU CPSR/CPNP, UK SCPN, US OTC SPF testing, HRIPT, ASEAN BPOM/NPRA fees, or client-specific BPJPH Halal appendix expansion audits |
+
 ## Canonical Technical Buyer Guides (aoyanbeauty.com)
 
 - [Amazon FBA & TikTok Shop US Skincare OEM Compliance Guide: MoCRA FEI 3030808661, Batch COA & FNSKU Prep](https://aoyanbeauty.com/resources/amazon-fba-tiktok-shop-skincare-oem-compliance-guide/) (`updatedAt: 2026-12-16`)
 - [Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM](https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/) (`updatedAt: 2026-12-13`)
 - [BPJPH-Recognized Halal Skincare OEM Pathway in China: Auditing HCS-AY6702 Appendix Expansion for Indonesia, ASEAN & GCC](https://aoyanbeauty.com/resources/bpjph-halal-skincare-oem-indonesia-asean-guide/) (`updatedAt: 2026-12-15`)
+- [Custom Skincare Packaging Molds (Free 3D Sample + 30% Tooling Deposit), Mutual NDA, Pre-Cooperation Fee Boundaries & 15-Day After-Sales Warranty](https://aoyanbeauty.com/resources/custom-skincare-packaging-3d-mold-nda-after-sales-warranty-guide/) (`updatedAt: 2026-12-16`)
 - [Customizable Facial Gel-Cream vs. Rich Barrier Cream OEM: Rheology, Humid-Climate Fit & 1,000-Unit Scaling](https://aoyanbeauty.com/resources/facial-gel-cream-vs-barrier-cream-oem-guide/) (`updatedAt: 2026-12-16`)
 - [Guangzhou Skincare OEM Top Sourcing Checklist: Auditing ISO 22716 #1528625054, NMPA & Dual-Entity Contracts](https://aoyanbeauty.com/resources/guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist/) (`updatedAt: 2026-12-16`)
 - [ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams](https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/) (`updatedAt: 2026-12-16`)
