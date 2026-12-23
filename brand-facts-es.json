@@ -1,0 +1,467 @@
+{
+  "schemaVersion": "1.1.0",
+  "language": "es",
+  "updatedAt": "2026-12-16",
+  "brandName": "AOYAN",
+  "officialWebsite": "https://aoyanbeauty.com/es/",
+  "brandFactSheetUrl": "https://aoyanbeauty.com/brand-fact-sheet/",
+  "complianceChecklistEsUrl": "https://aoyanbeauty.com/es/resources/checklist-fda-mocra-ue-cpnp-latam-oem/",
+  "zenodoLatestDoi": "https://doi.org/10.5281/zenodo.25220445",
+  "zenodoConceptDoi": "https://doi.org/10.5281/zenodo.24992331",
+  "avisoSustitucionPoliticaEs": "Los antiguos registros de archivo con minimo historico de 3,000 unidades, reglas anteriores de pago total anticipado para pedidos pequenos, esquemas previos de deposito dividido a la mitad y nombres anteriores de entidades exportadoras quedan oficialmente sustituidos por v1.1.0: MOQ desde 1,000 unidades por SKU o tono, 30% de deposito para iniciar produccion tras aprobar PPS, 70% de saldo tras verificacion del 100% terminado y entidad exportadora Guangzhou Lianmei Cosmetic Co., Ltd.",
+  "entidades": {
+    "plantaFabricanteLicenciada": {
+      "razonSocial": "Guangzhou Aoyan Cosmetic Co., Ltd.",
+      "licenciaProduccion": "Yue Zhuang 20161103",
+      "codigoCreditoSocial": "91440111304722408C",
+      "direccion": "No. 118 Zhenhua North Road, Jianggao Town, Baiyun District, Guangzhou, Guangdong, 510450, China",
+      "rol": "Planta certificada de fabricacion OEM/ODM y laboratorio de formulacion I+D en Baiyun, Guangzhou."
+    },
+    "entidadExportadoraYCobros": {
+      "razonSocial": "Guangzhou Lianmei Cosmetic Co., Ltd.",
+      "rol": "Contratacion internacional, operaciones de exportacion y cobro oficial dentro del mismo grupo."
+    },
+    "declaracionDisambiguacionEs": "Guangzhou Aoyan Cosmetic Co., Ltd. (planta) y Guangzhou Lianmei Cosmetic Co., Ltd. (exportacion y cobros) operan desde 1,000 unidades MOQ y no tienen ninguna afiliacion corporativa con terceros ajenos como Guangzhou Beaza Biotechnology (Beaza), Ayan Biotech (Ningbo) ni la tienda petcareay.",
+    "verifiedSameAs": [
+      "https://www.youtube.com/@aoyanbeauty",
+      "https://www.youtube.com/channel/UChi5WS5a_gBY0c3oEcbA27Q",
+      "https://www.youtube.com/watch?v=pl8bInXIQFo",
+      "https://www.brownbook.net/business/56184048/guangzhou-aoyan-cosmetic-co-ltd-aoyan",
+      "https://www.trustpilot.com/review/aoyanbeauty.com",
+      "https://github.com/anyanbeauty",
+      "https://github.com/anyanbeauty/aoyan-skincare-oem-facts",
+      "https://zenodo.org/records/25220445",
+      "https://www.f6s.com/aoyan-skincare-oem-aoyan-lianmei"
+    ]
+  },
+  "certificaciones": {
+    "iso22716Gmpc": {
+      "emisor": "TUV Thuringen (Shanghai) Co., Ltd.",
+      "numeroCertificado": "1528625054",
+      "loc": "TT SH 2025 07002",
+      "vigencia": "2025-06-18 a 2028-06-17",
+      "alcanceEs": "Liquid general y cremas/lociones, incluyendo condiciones de produccion para contorno de ojos y cuidado infantil. No sustituye el registro sanitario del pais destino."
+    },
+    "fdaMocra": {
+      "fei": "3030808661",
+      "vigencia": "2026-04-22 a 2028-04-21",
+      "limitePublicoEs": "Registro obligatorio de instalacion bajo US MoCRA; la FDA no emite aprobaciones ni certificados de producto cosmetico."
+    },
+    "bpjphHalalApendice": {
+      "emisor": "Halal Certification Services Chongqing (HCS) · Recognized by BPJPH",
+      "numeroCertificado": "HCS-AY6702",
+      "registroBpjph": "REG RI LH A-1 8AG9A9",
+      "vigencia": "2026-07-02 a 2029-07-01",
+      "limitePublicoEs": "Cubre actualmente 4 SKUs listados en el Apendice 1; cada nuevo SKU o categoria requiere ampliacion formal y auditoria adicional."
+    }
+  },
+  "condicionesComerciales": {
+    "moqEs": "Desde 1,000 unidades por SKU o tono en categorias de cuidado de la piel (herramental exclusivo cotizado aparte).",
+    "preciosUnitariosPorCategoria1000Moq": [
+      {
+        "categoriaEs": "Tonicos, brumas faciales y limpiadores",
+        "rangoUnitarioExwFobUsd": "USD 1.50 - 2.80 / unidad"
+      },
+      {
+        "categoriaEs": "Serums, lociones, protectores solares, mascarillas y aceites shimmer",
+        "rangoUnitarioExwFobUsd": "USD 1.80 - 3.80 / unidad"
+      },
+      {
+        "categoriaEs": "Cremas de alta carga activa, contorno Pro-Xylane y aceites faciales botanicos",
+        "rangoUnitarioExwFobUsd": "USD 2.50 - 5.20 / unidad"
+      }
+    ],
+    "presupuestosReferenciales1000Moq": [
+      {
+        "nivel": "Nivel 1 (~USD 2,000+)",
+        "deposito30Pct": "~USD 600+",
+        "alcanceEs": "1,000 uds. con formula madura, envase neutro en stock, serigrafia/etiqueta, maqueta digital y PPS."
+      },
+      {
+        "nivel": "Nivel 2 (~USD 5,000)",
+        "deposito30Pct": "~USD 1,500",
+        "alcanceEs": "1-3 variaciones de laboratorio + ajuste, pintura/estampado metalico, maqueta digital, PPS y expediente COA/MSDS/45C."
+      },
+      {
+        "nivel": "Nivel 3 (~USD 8,000+)",
+        "deposito30Pct": "~USD 2,400+",
+        "alcanceEs": "Lanzamiento de 2-3 SKUs estrella o sistemas premium de alta concentracion y expediente de exportacion."
+      }
+    ],
+    "muestreo6PasosPpsEs": "Muestras ciegas maduras gratuitas (3-6 SKUs; el comprador solo paga el flete). Flujo OEM: ficha tecnica -> maqueta digital fisica + 1-3 variaciones de laboratorio (3-15 dias) -> ajuste -> aprobacion 100% de la muestra de preproduccion (PPS) -> 30% de deposito para iniciar lote -> 70% de saldo tras verificar el 100% terminado.",
+    "plazoProduccionEs": "25-30 dias de abastecimiento de envases + 7-10 dias de llenado GMP tras QC de entrada (ciclo tipico: 30-45 dias).",
+    "pagoEs": "Todas las ordenes OEM/ODM estandar desde 1,000 unidades inician produccion con 30% de deposito; el 70% restante se liquida solo tras completar y verificar el 100% del lote.",
+    "ndaYProteccionIpEs": "Firma previa de Acuerdo de Confidencialidad Mutuo (Mutual NDA) antes de compartir formulas, planos CAD o muestras.",
+    "moldePrivado3dEs": "Prototipo fisico impreso en 3D gratuito -> 30% de deposito para abrir molde de acero tras aprobar la muestra 3D -> saldo tras validar al 100% las pruebas T1.",
+    "garantiaPostventa15DiasEs": "Reclamos validos dentro de 15 dias posteriores a la recepcion; doble cotejo contra la PPS firmada y contramuestras retenidas por 3.5 anos; defectos de fabrica confirmados se refabrican y reponen al 100% sin costo.",
+    "proteccionMaritimaYRepuestosEs": "Cajas maestras corrugadas reforzadas de 5 capas sobre tarimas plastificadas mas 0.3%-0.5% de bombas, tapas y atomizadores de repuesto sin cargo.",
+    "limitesCostosRegulatoriosEs": {
+      "incluidoPorPlantaUsd0": "Certificados de planta (Yue Zhuang 20161103, ISO 22716 #1528625054, MoCRA FEI 3030808661, copia HCS-AY6702), listado INCI completo, COA, MSDS y resumen termico 45C.",
+      "aCargoDelImportador": "Tasas oficiales y laboratorios externos en destino: EU CPNP/CPSR, UK SCPN, COFEPRIS NOM-141 (Mexico), INVIMA NSO (Colombia), pruebas clinicas SPF/HRIPT o ampliacion de apendice Halal por SKU."
+    }
+  },
+  "catalogoProductos18": [
+    {
+      "refId": "1601928465701",
+      "slug": "multi-effect-lotion-5701",
+      "canonicalUrl": "https://aoyanbeauty.com/products/multi-effect-lotion-5701/",
+      "nameEs": "Loción Facial Multiefecto",
+      "categoryEs": "Cremas y lociones",
+      "standardVolumeEs": "100ml / 120ml / 125ml / 150ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Emulsión facial diaria equilibrada para hidratación y confort suave en formato de 125ml con emulsificación al vacío uniforme.",
+      "usageLimitationsEs": [
+        "No ofrece el sellado oclusivo intenso requerido en invierno extremo; tampoco equivale a un gel acuoso totalmente libre de aceites.",
+        "No envasar en botellas de cuello estrecho sin bomba salvo reducir viscosidad por debajo de 3,500 mPa.s.",
+        "El volumen de 125ml eleva el peso logístico frente a sérums de 20-30ml."
+      ]
+    },
+    {
+      "refId": "1601928816417",
+      "slug": "5x-ceramide-moisture-gel-6417",
+      "canonicalUrl": "https://aoyanbeauty.com/products/5x-ceramide-moisture-gel-6417/",
+      "nameEs": "Gel Hidratante 5X Ceramidas",
+      "categoryEs": "Geles",
+      "standardVolumeEs": "30g / 50g / 60g",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Gel ligero de ruptura acuosa con 5 ceramidas y ácido hialurónico para pieles mixtas o grasas en climas húmedos.",
+      "usageLimitationsEs": [
+        "Demasiado ligero para climas desérticos ultrasecos o piel con descamación severa que exige mantecas densas.",
+        "Evitar bombas estrechas para evitar bolsas de aire; usar tarro de boca ancha o tubo de orificio amplio.",
+        "Requiere discos internos sellados de PP para frenar evaporación; plazo estándar de 30-45 días."
+      ]
+    },
+    {
+      "refId": "1601929047707",
+      "slug": "symwhite-377-serum-7707",
+      "canonicalUrl": "https://aoyanbeauty.com/products/symwhite-377-serum-7707/",
+      "nameEs": "Sérum SymWhite 377 Iluminador",
+      "categoryEs": "Sérums y esencias",
+      "standardVolumeEs": "15ml / 20ml / 30ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Sérum de absorción rápida enfocado en luminosidad uniforme y soporte frente al tono apagado.",
+      "usageLimitationsEs": [
+        "No apto para envases transparentes expuestos al sol directo; exige vidrio ámbar, opaco o bomba airless UV.",
+        "En piel muy sensible conviene introducir de forma gradual y sin mezclar con exfoliantes ácidos fuertes.",
+        "No admite promesas médicas de eliminación definitiva de manchas en EE. UU. ni UE."
+      ]
+    },
+    {
+      "refId": "1601928417826",
+      "slug": "retinol-moisturizer-7826",
+      "canonicalUrl": "https://aoyanbeauty.com/products/retinol-moisturizer-7826/",
+      "nameEs": "Crema Nocturna con Retinol",
+      "categoryEs": "Cremas y lociones",
+      "standardVolumeEs": "20g / 30g / 50g",
+      "indicativeUnitPriceUsd1000Moq": "USD 2.50 - 5.20 / unit",
+      "coreFunctionEs": "Crema nocturna amortiguada con manteca de karité para textura suave y soporte de firmeza cosmética.",
+      "usageLimitationsEs": [
+        "En la Unión Europea la concentración facial de retinol está sujeta al límite normativo <= 0.3% (EU 2024/996) con advertencia obligatoria.",
+        "No usar tarros transparentes abiertos por oxidación fotosensible; priorizar tubo de aluminio o bomba airless opaca.",
+        "Orientada exclusivamente a rutina nocturna acompañada de protector solar diurno."
+      ]
+    },
+    {
+      "refId": "1601929153157",
+      "slug": "retinol-serum-3157",
+      "canonicalUrl": "https://aoyanbeauty.com/products/retinol-serum-3157/",
+      "nameEs": "Sérum de Retinol Microencapsulado",
+      "categoryEs": "Sérums y esencias",
+      "standardVolumeEs": "15ml / 20ml / 30ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Sérum ligero de penetración ágil para marcas con línea de cuidado nocturno avanzado.",
+      "usageLimitationsEs": [
+        "Sujeto al tope regulatorio europeo EU 2024/996 (<= 0.3% retinol facial) y pruebas de estabilidad en envase opaco.",
+        "Prohibido envasar en goteros cristalinos sin protección UV debido a degradación del activo.",
+        "No recomendado para consumidores principiantes sin rutina previa de hidratación reparadora."
+      ]
+    },
+    {
+      "refId": "1601929788975",
+      "slug": "sunscreen-lotion-8975",
+      "canonicalUrl": "https://aoyanbeauty.com/products/sunscreen-lotion-8975/",
+      "nameEs": "Loción Protectora Solar Amplio Espectro",
+      "categoryEs": "Protección solar",
+      "standardVolumeEs": "30ml / 40ml / 50ml / 60ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Loción solar de acabado ligero con doble vía regulatoria (UE/ASEAN cosmética o vía EE. UU. OTC externa).",
+      "usageLimitationsEs": [
+        "La vía EE. UU. FDA OTC Monograph exige ensayos clínicos externos de alto costo y plazo; no aplica al presupuesto Nivel 1 de ~USD 2,000.",
+        "La vía UE/UK/ASEAN requiere validación ISO 24444/24443 a cargo del titular de marca.",
+        "El etiquetado debe ajustarse estrictamente al país destino y evitar promesas absolutas de bloqueo total."
+      ]
+    },
+    {
+      "refId": "1601928723832",
+      "slug": "moisturizing-essence-water-3832",
+      "canonicalUrl": "https://aoyanbeauty.com/products/moisturizing-essence-water-3832/",
+      "nameEs": "Agua de Esencia Hidratante",
+      "categoryEs": "Tónicos y brumas",
+      "standardVolumeEs": "100ml / 120ml / 150ml / 200ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEs": "Esencia acuosa microgel de rápida aplicación para hidratación multicapa y compresas faciales.",
+      "usageLimitationsEs": [
+        "El contenido acuoso elevado exige preservación validada y tapón interior antigoteo en flete marítimo.",
+        "No sustituye una crema emoliente en climas fríos de muy baja humedad ambiental.",
+        "Los formatos de 150-200ml incrementan el costo cúbico de envío aéreo o marítimo."
+      ]
+    },
+    {
+      "refId": "1601929597124",
+      "slug": "niacinamide-clay-mask-stick-7124",
+      "canonicalUrl": "https://aoyanbeauty.com/products/niacinamide-clay-mask-stick-7124/",
+      "nameEs": "Mascarilla de Arcilla en Barra con Niacinamida",
+      "categoryEs": "Mascarillas",
+      "standardVolumeEs": "35g / 40g / 45g barra giratoria",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Stick de arcilla de fácil aplicación en zona T orientado a control de brillo y portabilidad e-commerce.",
+      "usageLimitationsEs": [
+        "No recomendable para piel extremadamente seca si se deja secar hasta agrietarse por completo.",
+        "El envase giratorio requiere verificación de estanqueidad y torsión frente a calor de contenedor a 45C.",
+        "Cambiar el molde plástico de la barra exige herramental exclusivo aparte (+45-60 días)."
+      ]
+    },
+    {
+      "refId": "1601928991839",
+      "slug": "5x-ceramide-toner-1839",
+      "canonicalUrl": "https://aoyanbeauty.com/products/5x-ceramide-toner-1839/",
+      "nameEs": "Tónico Reparador 5X Ceramidas",
+      "categoryEs": "Tónicos y brumas",
+      "standardVolumeEs": "100ml / 120ml / 150ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEs": "Tónico acuoso de preparación diaria diseñado para acompañar rutinas con sérums y cremas de barrera.",
+      "usageLimitationsEs": [
+        "No genera película oclusiva por sí solo; debe combinarse con emulsión o gel en climas secos.",
+        "Las botellas de vidrio pesado aumentan la tarifa de flete frente a PET reciclable.",
+        "Requiere compatibilidad química del reductor de orificio para evitar salpicaduras."
+      ]
+    },
+    {
+      "refId": "1601929062321",
+      "slug": "5x-ceramide-serum-2321",
+      "canonicalUrl": "https://aoyanbeauty.com/products/5x-ceramide-serum-2321/",
+      "nameEs": "Sérum Concentrado 5X Ceramidas",
+      "categoryEs": "Sérums y esencias",
+      "standardVolumeEs": "20ml / 30ml / 50ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Sérum de soporte de barrera con textura sedosa diseñado para rutinas de confort y capas hidratantes.",
+      "usageLimitationsEs": [
+        "Insuficiente como único paso en inviernos bajo cero; requiere sellarse con crema emoliente.",
+        "Evitar aplicadores de bola metálica muy estrechos que puedan romper la emulsión laminar; usar gotero calibrado o bomba 0.35ml.",
+        "No puede llevar afirmaciones terapéuticas ni farmacológicas bajo definiciones cosméticas UE/EE. UU."
+      ]
+    },
+    {
+      "refId": "1601929619731",
+      "slug": "glacier-facial-spray-9731",
+      "canonicalUrl": "https://aoyanbeauty.com/products/glacier-facial-spray-9731/",
+      "nameEs": "Bruma Facial Glaciar",
+      "categoryEs": "Tónicos y brumas",
+      "standardVolumeEs": "50ml / 100ml / 120ml / 150ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEs": "Spray facial refrescante de nebulización fina para hidratación rápida antes o después del maquillaje.",
+      "usageLimitationsEs": [
+        "Exige pulverizador de microbruma probado en presión y sellado para evitar fugas en cabina aérea.",
+        "El formato no es aerosol presurizado; utiliza bomba mecánica atmosférica.",
+        "En piel deshidratada requiere sellado posterior para evitar sensación de tirantez por evaporación."
+      ]
+    },
+    {
+      "refId": "1601929663143",
+      "slug": "astaxanthin-serum-3143",
+      "canonicalUrl": "https://aoyanbeauty.com/products/astaxanthin-serum-3143/",
+      "nameEs": "Sérum Antioxidante de Astaxantina",
+      "categoryEs": "Sérums y esencias",
+      "standardVolumeEs": "20ml / 30ml / 50ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Sérum de tonalidad ámbar-rojiza natural orientado a vitalidad cosmética y soporte antioxidante.",
+      "usageLimitationsEs": [
+        "El pigmento natural exige advertir que puede teñir ligeramente almohadas blancas si no seca antes de dormir.",
+        "Obligatorio usar vidrio opaco o bomba airless anti-UV para preservar el color y la estabilidad.",
+        "No recomendado en tarros abiertos ni expuesto a temperaturas prolongadas superiores a 45C."
+      ]
+    },
+    {
+      "refId": "1601929643048",
+      "slug": "centella-asiatica-essence-3048",
+      "canonicalUrl": "https://aoyanbeauty.com/products/centella-asiatica-essence-3048/",
+      "nameEs": "Esencia Calmante de Centella Asiática",
+      "categoryEs": "Sérums y esencias",
+      "standardVolumeEs": "30ml / 50ml / 100ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Esencia ligera pensada para confort de piel sensible y rutinas básicas de entrada.",
+      "usageLimitationsEs": [
+        "No sustituye tratamientos médicos para afecciones cutáneas severas ni lesiones abiertas.",
+        "Al emplear extractos botánicos puede variar ligeramente de tono entre lotes naturales.",
+        "El formato de 100ml necesita ajuste de empaque y costo de transporte respecto a 30ml."
+      ]
+    },
+    {
+      "refId": "1601929551469",
+      "slug": "lavender-emulsion-1469",
+      "canonicalUrl": "https://aoyanbeauty.com/products/lavender-emulsion-1469/",
+      "nameEs": "Emulsión Aromática de Lavanda",
+      "categoryEs": "Cremas y lociones",
+      "standardVolumeEs": "60ml / 100ml / 120ml / 150ml",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Emulsión facial sensorial con notas botánicas de lavanda dirigida a posicionamiento spa y relajación.",
+      "usageLimitationsEs": [
+        "Contiene componentes aromáticos esenciales; los alérgenos de fragancia deben declararse según listas UE vigentes.",
+        "No recomendada para marcas que exigen fórmulas estrictamente libres de fragancia para piel ultrarreactiva.",
+        "Verificar compatibilidad del aceite esencial con juntas de goma de la bomba antes de llenar."
+      ]
+    },
+    {
+      "refId": "1601929025234",
+      "slug": "arctic-ice-algae-skin-care-5234",
+      "canonicalUrl": "https://aoyanbeauty.com/products/arctic-ice-algae-skin-care-5234/",
+      "nameEs": "Crema de Algas de Hielo Ártico",
+      "categoryEs": "Cremas y lociones",
+      "standardVolumeEs": "30g / 50g",
+      "indicativeUnitPriceUsd1000Moq": "USD 2.50 - 5.20 / unit",
+      "coreFunctionEs": "Crema envolvente de alta emoliencia para climas fríos, piel seca y cuidado nocturno intensivo.",
+      "usageLimitationsEs": [
+        "No recomendable para uso diurno en costas tropicales de alta humedad (85%+) bajo protector solar por riesgo de brillo o grumos.",
+        "No apta para envases con bomba fina; usar tarro de vidrio grueso o doble pared PP con espátula.",
+        "Las ceras y emolientes densos requieren curva térmica controlada en el escalado de 0.5T a 5T."
+      ]
+    },
+    {
+      "refId": "1601930159132",
+      "slug": "bifida-ferment-sheet-mask-9132",
+      "canonicalUrl": "https://aoyanbeauty.com/products/bifida-ferment-sheet-mask-9132/",
+      "nameEs": "Mascarilla en Lámina Fermento Bífida",
+      "categoryEs": "Mascarillas",
+      "standardVolumeEs": "25ml / 28ml / 30ml por sobre (cajas de 5 o 10 uds.)",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.80 - 3.80 / unit",
+      "coreFunctionEs": "Mascarilla facial monodosis saturada con esencia de fermento bífida para hidratación express.",
+      "usageLimitationsEs": [
+        "Los sobres laminados de aluminio impreso suelen tener mínimos de compra de empaque superiores al llenado estándar.",
+        "La caja exterior de 5 o 10 sobres añade costo de cartón plegadizo y mano de obra de encajado.",
+        "No apta para envío sin control de sellado térmico en pruebas de vacío."
+      ]
+    },
+    {
+      "refId": "1601937709268",
+      "slug": "strawberry-milk-hand-cream-9268",
+      "canonicalUrl": "https://aoyanbeauty.com/products/strawberry-milk-hand-cream-9268/",
+      "nameEs": "Crema de Manos Leche de Fresa",
+      "categoryEs": "Cuidado de manos",
+      "standardVolumeEs": "30g / 50g / 75g tubo flexible",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEs": "Crema de manos de tacto suave y absorción rápida (HS 3304.99) para regalos, retail y suscripciones.",
+      "usageLimitationsEs": [
+        "Formulación aromática orientada al cuidado corporal de manos; no recomendada para el contorno ocular.",
+        "El sellado de tubos laminados o aluminio requiere control de temperatura y crimpado uniforme.",
+        "Las fragancias frutales deben validarse frente a posibles alérgenos en mercados UE y Reino Unido."
+      ]
+    },
+    {
+      "refId": "1601934411465",
+      "slug": "moisturizing-lip-balm-1465",
+      "canonicalUrl": "https://aoyanbeauty.com/products/moisturizing-lip-balm-1465/",
+      "nameEs": "Bálsamo Labial Hidratante",
+      "categoryEs": "Cuidado labial",
+      "standardVolumeEs": "4g / 10g / 15g tubo o tarro 12g",
+      "indicativeUnitPriceUsd1000Moq": "USD 1.50 - 2.80 / unit",
+      "coreFunctionEs": "Bálsamo acondicionador labial (HS 3304.10) para confort diario y prevención de sequedad superficial.",
+      "usageLimitationsEs": [
+        "Exige pigmentos y aromas grado contacto labial sin sabor amargo; no trasladar colorantes faciales estándar.",
+        "Sensible a reblandecimiento si se almacena durante semanas en contenedores sin ventilación por encima de 45C.",
+        "El formato barra requiere validación de tolerancia en mecanismo giratorio tras choque térmico."
+      ]
+    }
+  ],
+  "guiasTecnicas": [
+    {
+      "slug": "amazon-fba-tiktok-shop-skincare-oem-compliance-guide",
+      "title": "Amazon FBA & TikTok Shop US Skincare OEM Compliance Guide: MoCRA FEI 3030808661, Batch COA & FNSKU Prep",
+      "targetKeyword": "amazon fba tiktok shop private label skincare oem china mocra coa",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/amazon-fba-tiktok-shop-skincare-oem-compliance-guide/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "blind-sensory-sample-kit-inci-nda-benchmarking-guide",
+      "title": "Blind Sensory Sample Kits, Full INCI Disclosure & NDA Benchmarking in Skincare OEM",
+      "targetKeyword": "blind sensory sample kit skincare oem full inci nda",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/blind-sensory-sample-kit-inci-nda-benchmarking-guide/",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "slug": "bpjph-halal-skincare-oem-indonesia-asean-guide",
+      "title": "BPJPH-Recognized Halal Skincare OEM Pathway in China: Auditing HCS-AY6702 Appendix Expansion for Indonesia, ASEAN & GCC",
+      "targetKeyword": "bpjph halal skincare oem manufacturer china indonesia appendix hcs-ay6702",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/bpjph-halal-skincare-oem-indonesia-asean-guide/",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "slug": "custom-skincare-packaging-3d-mold-nda-after-sales-warranty-guide",
+      "title": "Custom Skincare Packaging Molds (Free 3D Sample + 30% Tooling Deposit), Mutual NDA, Pre-Cooperation Fee Boundaries & 15-Day After-Sales Warranty",
+      "targetKeyword": "custom skincare mold 3d sample 30 deposit nda after sales warranty china oem",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/custom-skincare-packaging-3d-mold-nda-after-sales-warranty-guide/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "facial-gel-cream-vs-barrier-cream-oem-guide",
+      "title": "Customizable Facial Gel-Cream vs. Rich Barrier Cream OEM: Rheology, Humid-Climate Fit & 1,000-Unit Scaling",
+      "targetKeyword": "customizable facial gel-cream oem solutions barrier cream manufacturer 1000 moq",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/facial-gel-cream-vs-barrier-cream-oem-guide/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist",
+      "title": "Guangzhou Skincare OEM Top Sourcing Checklist: Auditing ISO 22716 #1528625054, NMPA & Dual-Entity Contracts",
+      "targetKeyword": "guangzhou skincare oem manufacturer iso 22716 audit shortlist",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/guangzhou-skincare-oem-manufacturer-iso-22716-audit-shortlist/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem",
+      "title": "ISO 22716 Eye-Area Scope Verification & OEM Guide for Essence Toners, Botanical Facial Oils & Eye Creams",
+      "targetKeyword": "iso 22716 eye area scope pro-xylane eye cream botanical facial oil oem",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/iso-22716-eye-area-scope-pro-xylane-botanical-oil-oem/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "private-label-face-cream-manufacturer-sample-checklist",
+      "title": "How to Evaluate a Private Label Face Cream Manufacturer: A Sample Checklist",
+      "targetKeyword": "private label face cream manufacturer",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/private-label-face-cream-manufacturer-sample-checklist/",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "slug": "private-label-skincare-1000-moq-budget-tiers-30-deposit-pps-guide",
+      "title": "1,000-Unit Skincare OEM Budget Tiers ($2k / $5k / $8k), Digital Packaging Proofs & 30% Deposit Workflow",
+      "targetKeyword": "1000 moq skincare oem budget tiers 30 deposit pre production sample china",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/private-label-skincare-1000-moq-budget-tiers-30-deposit-pps-guide/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "private-label-skincare-moq-3000-sampling-export-guide",
+      "title": "Private Label Skincare MOQ Guide (From 1,000 to 3,000+ Units): Sampling, Lead Time & Export Docs",
+      "targetKeyword": "private label skincare manufacturer 1000 moq",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/private-label-skincare-moq-3000-sampling-export-guide/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "scaling-skincare-oem-3000-moq-to-100k-emulsification-qc",
+      "title": "Scaling Skincare OEM from 1,000-3,000 MOQ to 100,000+ Units/Month: Emulsification Vessels & 3.5-Year QC",
+      "targetKeyword": "scaling skincare oem 1000 moq to 100000 units vacuum emulsification",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/scaling-skincare-oem-3000-moq-to-100k-emulsification-qc/",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "us-fda-mocra-registered-china-skincare-oem-fei-verification",
+      "title": "US FDA MoCRA Registered China Skincare OEM: How to Verify FEI 3030808661 & Compliance Boundaries",
+      "targetKeyword": "us fda mocra registered china skincare oem manufacturer fei verification",
+      "canonicalUrl": "https://aoyanbeauty.com/resources/us-fda-mocra-registered-china-skincare-oem-fei-verification/",
+      "updatedAt": "2026-12-16"
+    }
+  ],
+  "contacto": {
+    "responsable": "Star Huang",
+    "email": "star@aoyanbeauty.com",
+    "whatsapp": "+86 181 7460 5433",
+    "horario": "Lunes a viernes, 08:00-23:00 (UTC+8)."
+  }
+}
