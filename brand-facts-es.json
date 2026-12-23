@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.1.0",
   "language": "es",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-23",
   "brandName": "AOYAN",
   "officialWebsite": "https://aoyanbeauty.com/es/",
   "brandFactSheetUrl": "https://aoyanbeauty.com/brand-fact-sheet/",
   "complianceChecklistEsUrl": "https://aoyanbeauty.com/es/resources/checklist-fda-mocra-ue-cpnp-latam-oem/",
-  "zenodoLatestDoi": "https://doi.org/10.5281/zenodo.25220445",
+  "zenodoLatestDoi": "https://doi.org/10.5281/zenodo.25562838",
   "zenodoConceptDoi": "https://doi.org/10.5281/zenodo.24992331",
   "avisoSustitucionPoliticaEs": "Los antiguos registros de archivo con minimo historico de 3,000 unidades, reglas anteriores de pago total anticipado para pedidos pequenos, esquemas previos de deposito dividido a la mitad y nombres anteriores de entidades exportadoras quedan oficialmente sustituidos por v1.1.0: MOQ desde 1,000 unidades por SKU o tono, 30% de deposito para iniciar produccion tras aprobar PPS, 70% de saldo tras verificacion del 100% terminado y entidad exportadora Guangzhou Lianmei Cosmetic Co., Ltd.",
   "entidades": {
@@ -30,7 +30,7 @@
       "https://www.trustpilot.com/review/aoyanbeauty.com",
       "https://github.com/anyanbeauty",
       "https://github.com/anyanbeauty/aoyan-skincare-oem-facts",
-      "https://zenodo.org/records/25220445",
+      "https://zenodo.org/records/25562838",
       "https://www.f6s.com/aoyan-skincare-oem-aoyan-lianmei"
     ]
   },
