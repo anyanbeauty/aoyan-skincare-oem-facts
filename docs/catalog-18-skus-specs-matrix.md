@@ -1,6 +1,6 @@
 # AOYAN Active 18-SKU OEM/ODM Catalog Specifications & Objective Limitations
 
-Canonical product catalog synchronized from `business-truth.json` (`schemaVersion: 1.1.0`, `updatedAt: 2026-12-16`). Browse full product pages: [https://aoyanbeauty.com/products/](https://aoyanbeauty.com/products/).
+Canonical product catalog synchronized from `business-truth.json` (`schemaVersion: 1.1.0`, `updatedAt: 2026-12-23`). Browse full product pages: [https://aoyanbeauty.com/products/](https://aoyanbeauty.com/products/).
 
 ## 1,000 MOQ Indicative Unit Price Brackets by Category
 
