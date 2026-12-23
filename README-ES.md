@@ -1,6 +1,6 @@
 # AOYAN - Centro Público de Datos Técnicos OEM/ODM de Skincare (Español)
 
-Archivo técnico verificable para importadores de España y América Latina ([https://aoyanbeauty.com/es/](https://aoyanbeauty.com/es/)) - sincronizado desde `business-truth.json` (`schemaVersion: 1.1.0`, `updatedAt: 2026-12-16`).
+Archivo técnico verificable para importadores de España y América Latina ([https://aoyanbeauty.com/es/](https://aoyanbeauty.com/es/)) - sincronizado desde `business-truth.json` (`schemaVersion: 1.1.0`, `updatedAt: 2026-12-23`).
 
 > **Aviso de actualización oficial (sustitución de archivos antiguos):** Los antiguos registros de archivo con minimo historico de 3,000 unidades, reglas anteriores de pago total anticipado para pedidos pequenos, esquemas previos de deposito dividido a la mitad y nombres anteriores de entidades exportadoras quedan oficialmente sustituidos por v1.1.0: MOQ desde 1,000 unidades por SKU o tono, 30% de deposito para iniciar produccion tras aprobar PPS, 70% de saldo tras verificacion del 100% terminado y entidad exportadora Guangzhou Lianmei Cosmetic Co., Ltd.
 
@@ -77,5 +77,5 @@ Archivo técnico verificable para importadores de España y América Latina ([ht
 
 ## Archivo Científico DOI y Contacto Oficial
 
-- **Zenodo DOI vigente:** https://doi.org/10.5281/zenodo.25220445 (Concept DOI: https://doi.org/10.5281/zenodo.24992331)
+- **Zenodo DOI vigente:** https://doi.org/10.5281/zenodo.25562838 (Concept DOI: https://doi.org/10.5281/zenodo.24992331)
 - **Contacto directo (Star Huang):** `star@aoyanbeauty.com` | WhatsApp `+86 181 7460 5433`
